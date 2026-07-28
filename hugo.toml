@@ -164,52 +164,36 @@ disableHugoGeneratorInject = false
     url  = "https://www.instagram.com/projectneodrive/"
 
 
+# The seven argument chapters are indexed on /why/ and on the home page,
+# rather than each taking a slot in the top bar.
 [menu]
 
 [[menu.main]]
-  identifier = "problem"
-  name       = "Problem"
-  url        = "/problem/"
+  identifier = "why"
+  name       = "Why"
+  url        = "/why/"
   weight     = 10
 
 [[menu.main]]
-  identifier = "approach"
-  name       = "Approach"
-  url        = "/approach/"
+  identifier = "vehicles"
+  name       = "Vehicles"
+  url        = "/vehicles/"
   weight     = 20
 
 [[menu.main]]
-  identifier = "humans"
-  name       = "Designing for Humans"
-  url        = "/humans/"
+  identifier = "modules"
+  name       = "Modules"
+  url        = "/modules/"
   weight     = 30
 
 [[menu.main]]
-  identifier = "limits"
-  name       = "Living Within Limits"
-  url        = "/limits/"
+  identifier = "research"
+  name       = "Research"
+  url        = "/research/"
   weight     = 40
-
-[[menu.main]]
-  identifier = "physics"
-  name       = "The laws of Physics"
-  url        = "/physics/"
-  weight     = 50
-
-[[menu.main]]
-  identifier = "economic"
-  name       = "Making It Viable"
-  url        = "/economic/"
-  weight     = 60
 
 [[menu.main]]
   identifier = "join"
   name       = "Build With Us"
   url        = "/join/"
-  weight     = 70
-  
-[[menu.main]]
-  identifier = "vehicles"
-  name       = "Vehicles"
-  url        = "/vehicles/"
-  weight     = 80
+  weight     = 50

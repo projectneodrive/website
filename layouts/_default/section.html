@@ -1,0 +1,21 @@
+{{/*
+  Section pages (why, vehicles, modules, research, join) are hand-curated index
+  pages: they list their children in the body with descriptions and icons.
+  The theme's list.html appends an automatic, date-grouped list of child pages,
+  which for undated content renders as a "0001" year heading followed by a bare
+  link list. This layout renders title + content only.
+
+  Taxonomy pages (categories, tags, series) are unaffected and still use the
+  theme's list.html.
+*/}}
+{{ define "main" }}
+    <div class="content">
+        <main class="posts">
+            <h1>{{ .Title }}</h1>
+
+            {{ if .Content }}
+                <div class="content">{{ .Content }}</div>
+            {{ end }}
+        </main>
+    </div>
+{{ end }}
