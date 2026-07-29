@@ -151,7 +151,7 @@ Judged as a vehicle, SUV1 is a poor one. Judged as a research instrument, it did
 
 {{< figure src="/vehicles/SUV1/img/eggshellVaccuumbagging.jpg" alt="Two eggshells under yellow vacuum bagging film, curing on the workshop floor" caption="Wet-laid glass skins curing under vacuum, one eggshell at a time. Each shell was bagged that way." class="center" >}}
 
-{{< figure src="/vehicles/SUV1/img/glueingEggshellAndSkateboard.jpg" alt="The composite plate on trestles with eggshells bonded into its cutouts, held by lead weights and clamps, green epoxy fillets at the joints" caption="Bonding the eggshells into the plate: thixotroped epoxy fillets, steel weights and clamps for pressure, then ±45° glass bands over-laminated across each junction." class="center" >}}
+{{< figure src="/vehicles/SUV1/img/glueingEggshellAndSkateboard.jpg" alt="The composite plate with eggshells bonded into its cutouts, held by lead weights and clamps, green epoxy fillets at the joints" caption="Bonding the eggshells into the plate: thixotroped epoxy fillets, lead weights and clamps for pressure, then ±45° glass bands over-laminated across each junction." class="center" >}}
 
 <!-- TODO: an outdoor photo of it actually rolling, if one exists — every photo
      here is from inside the workshop. -->
