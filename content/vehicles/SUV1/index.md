@@ -149,9 +149,9 @@ Judged as a vehicle, SUV1 is a poor one. Judged as a research instrument, it did
 
 {{< figure src="/vehicles/SUV1/img/3DprintedEggshell.jpeg" alt="Two 3D-printed PETG eggshell cores on a bench, printed in segments and bonded together, one cut open" caption="Eggshell cores, printed in PETG at 5% infill in segments and bonded together, before any glass went on. The bolt circle at the base is the interface to the plate; the crown takes the steel fork hardpoint." class="center" >}}
 
-{{< figure src="/vehicles/SUV1/img/eggshellVaccuumbagging.jpg" alt="Two eggshells under yellow vacuum bagging film, curing on the workshop floor" caption="Wet-laid glass skins curing under vacuum, one eggshell at a time. Each shell was bagged, cured, then oven post-cured to raise its glass transition temperature." class="center" >}}
+{{< figure src="/vehicles/SUV1/img/eggshellVaccuumbagging.jpg" alt="Two eggshells under yellow vacuum bagging film, curing on the workshop floor" caption="Wet-laid glass skins curing under vacuum, one eggshell at a time. Each shell was bagged that way." class="center" >}}
 
-{{< figure src="/vehicles/SUV1/img/glueingEggshellAndSkateboard.jpg" alt="The composite plate on trestles with eggshells bonded into its cutouts, held by steel weights and clamps, green epoxy fillets at the joints" caption="Bonding the eggshells into the plate: thixotroped epoxy fillets, steel weights and clamps for pressure, then ±45° glass bands over-laminated across each junction." class="center" >}}
+{{< figure src="/vehicles/SUV1/img/glueingEggshellAndSkateboard.jpg" alt="The composite plate on trestles with eggshells bonded into its cutouts, held by lead weights and clamps, green epoxy fillets at the joints" caption="Bonding the eggshells into the plate: thixotroped epoxy fillets, steel weights and clamps for pressure, then ±45° glass bands over-laminated across each junction." class="center" >}}
 
 <!-- TODO: an outdoor photo of it actually rolling, if one exists — every photo
      here is from inside the workshop. -->
