@@ -12,26 +12,20 @@ Each module is documented so that someone else can build it without talking to u
 
 ---
 
-## Drive
-
 ### {{< icon "disc" >}} [Corner Module](/modules/corner-module/)
 Hub motor, disc brake, and suspension fork as a single self-contained corner unit. Lets us change vehicle topology without redesigning the drivetrain.
 
+### {{< icon "navigation" >}} [Steer-by-Wire](/modules/steer-by-wire/)
+Capstan-and-cable steering with a mechanical brake line, decoupling the steering column from the chassis so the corner module drops into almost any frame.
+
 ### {{< icon "cpu" >}} [Open FOC Firmware](/modules/foc-firmware/)
-Firmware for ~30 CHF field-oriented control boards, tuned for e-bike hub motors. The highest-leverage gap in the category, because firmware replicates for free.
+Firmware for ~30 CHF MKS Odrive clone field-oriented control boards, tuned for e-bike hub motors.
 
 ### {{< icon "battery-charging" >}} [Battery Pack](/modules/battery/)
 15S3P LiFePO4, 2.88 kWh, built cell-up with bolted bus bars. Serviceable at cell level, designed to outlive the prototype it was built for.
 
----
-
-## Controls
-
 ### {{< icon "toggle-left" >}} [CAN Commodo](/modules/commodo-can/)
 Handlebar controls and throttle over CAN. One bus, one connector, arbitrary number of inputs.
-
-### {{< icon "navigation" >}} [Steer-by-Wire](/modules/steer-by-wire/)
-Capstan-and-cable steering with a mechanical brake line, decoupling the steering column from the chassis so the corner module drops into almost any frame.
 
 ### {{< icon "footprints" >}} [Pedal-by-Wire Generator](/modules/pedal-by-wire/)
 Chainless pedal generation. Makes assistance level a software parameter instead of a mechanical one.
