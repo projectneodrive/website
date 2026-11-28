@@ -4,11 +4,9 @@ weight: 5
 url: "/why/"
 ---
 
-Before the vehicles and the modules, the reasoning that produced them.
+These seven chapters set out the reasoning behind the project, which came before any of the vehicles or modules.
 
-These seven chapters are the case for the whole project.
-
-They are meant to be read in sequence, but each one stands on its own.
+They build on each other in order, but each one can also be read on its own.
 
 ---
 
@@ -16,16 +14,16 @@ They are meant to be read in sequence, but each one stands on its own.
 Why cars are inefficient, polluting, and overkill for most trips.
 
 ### {{< icon "compass" >}} [Chapter 2: Our Approach](/approach/)
-How we're bridging the gap toward sustainable personal mobility.
+Why we build a series of light intermediate vehicles and test them with real users, instead of designing one ideal vehicle.
 
 ### {{< icon "users" >}} [Chapter 3: Designing for Humans](/humans/)
-Understanding what people actually need from their transportation.
+The needs, many of them hard to measure, that decide whether people actually use a mode of transport.
 
 ### {{< icon "scale" >}} [Chapter 4: Living Within Limits](/limits/)
-Working within the constraints of resources and sustainability.
+The climate, material and land limits a vehicle has to respect, and why electrification alone does not meet them.
 
 ### {{< icon "zap" >}} [Chapter 5: The Laws of Physics](/physics/)
-The fundamental principles that shape vehicle design.
+How mass, speed, aerodynamics and battery size set a vehicle's energy use and its danger to others.
 
 ### {{< icon "trending-up" >}} [Chapter 6: Making It Viable](/economic/)
 The economic conditions under which this could work, and the cost threshold that disqualifies it.

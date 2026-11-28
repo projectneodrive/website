@@ -12,15 +12,15 @@ Navigation for vehicles that are neither bicycles nor cars: wider than a bike, s
 
 ## Why this tool
 
-Every routing engine assumes you are one of three things: a car, a pedestrian, or a bicycle. An intermediate vehicle is none of them. Thats how your GPS send you on a path with fense designed to make cyclist slow down and dismount their bicycle but your velomobile don't have the maneuvrability necessary.
+Every routing engine assumes you are one of three things: a car, a pedestrian or a bicycle. An intermediate vehicle is none of them. That is how a GPS ends up sending you down a path with barriers designed to make cyclists slow down and dismount, which a velomobile doesn't have the manoeuvrability to get through.
 
 **Width.** Bicycle routing sends you down paths with anti-motorcycle gates, bollard spacings, chicanes, and barriers. A bicycle fits. A vehicle 80–120 cm wide does not, and discovers this at the gate, several kilometres into a route, with no alternative. There is no width parameter to set, because for a bicycle the question does not arise.
 
-**Slope asymmetry.** Bicycle routers treat gradient roughly symmetrically and assume broadly consistent effort. For some vehicle, this is not symmetric: it is **speed-capped on the flat and uphill by regulation and by available power, but not capped downhill**, where low drag and mass work in its favour. A steeper, longer route can genuinely be faster than a flatter, shorter one, which no bicycle router will ever suggest.
+**Slope asymmetry.** Bicycle routers treat gradient roughly symmetrically and assume broadly consistent effort. For some vehicles it is not symmetric at all: they are **speed-capped on the flat and uphill by regulation and by available power, but not capped downhill**, where low drag and mass work in their favour. A steeper, longer route can genuinely be faster than a flatter, shorter one, which no bicycle router will ever suggest.
 
 **Effort model.** With [pedal-by-wire](/modules/pedal-by-wire/), the relationship between gradient, speed, and rider effort is a configurable parameter rather than a fixed physical fact. A router that does not know the assistance configuration cannot estimate travel time.
 
-Together these mean the fastest and the *possible* route for this vehicle differ systematically from both the bike route and the car route. Getting this wrong is not an inconvenience: a rider blocked by a gate or sent up a hill the vehicle cannot climb at a reasonable speed learns that the vehicle does not work, which is exactly the adoption failure [Chapter 3](/humans/) is about.
+Together, these mean that the fastest and the *possible* routes for this vehicle differ systematically from both the bike route and the car route. Getting this wrong costs more than a detour: a rider blocked by a gate or sent up a hill the vehicle cannot climb at a reasonable speed learns that the vehicle does not work, which is exactly the adoption failure [Chapter 3](/humans/) is about.
 
 ---
 

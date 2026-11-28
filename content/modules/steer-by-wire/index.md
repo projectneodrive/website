@@ -27,21 +27,21 @@ Neither gives you what an intermediate vehicle actually needs: a way to put the 
 
 ## Why cable, and not electric
 
-This deserves emphasis, because "steer-by-wire" normally means electric actuation, and electric steer-by-wire would likely be a bad decision for this project.
+We want to be clear about this, because "steer-by-wire" normally means electric actuation, and electric steer-by-wire would most likely be a bad decision for this project.
 
-Electric steering brings: a safety-critical control loop, redundancy requirements, a failure mode where loss of power means loss of steering, future certification burden, and a repair story that no bike shop can support. Every one of those contradicts [Making It Viable](/economic/).
+Electric steering brings a safety-critical control loop, redundancy requirements, a failure mode where loss of power means loss of steering, a future certification burden, and repairs that no bike shop can do. Every one of those contradicts [Making It Viable](/economic/).
 
 A capstan and a brake cable bring none of them. The load path is mechanical and continuous, it is inspectable by eye, the components are bicycle commodities available everywhere, the failure modes are the well-understood failure modes of cable (stretch, fray, corrosion, and cable stretch is gradual and audible rather than sudden), and it can be adjusted at the roadside with an Allen key.
 
-It is the lowtech answer. This is what [Chapter 6](/economic/) means by *appropriate technology*.
+It is the low-tech answer. This is what [Chapter 6](/economic/) means by *appropriate technology*.
 
-It also pays off elsewhere in the vehicle. Because steering and braking are entirely mechanical, the [CAN bus](/modules/commodo-can/) carries no safety-critical function, and a total electrical failure leaves the rider with full control authority. Keeping the last line of control mechanical is what makes the rest of the electronics safe to experiment with.
+It also pays off elsewhere in the vehicle. Because steering and braking are entirely mechanical, the [CAN bus](/modules/commodo-can/) carries no safety-critical function, and a total electrical failure leaves the rider with full control authority. Because the last line of control is mechanical, we can experiment freely with the rest of the electronics.
 
 ---
 
 ## What we built
 
-Still working on it so not much to write here for now.
+We are still working on it, so there is not much to write here yet.
 
 ---
 
@@ -55,7 +55,7 @@ That is a direct answer to a constraint from [Designing for Humans](/humans/): i
 
 ## What failed, and what we would change
 
-Since we did not build it yet, we dont know. But we can tell you what failed with the previous approach. It was based of pushrod mounted on an axis. this axis took the torque from a handle bar trough two poorly sized cardan with ony a little screw that started eating the metal rod and introduced way too much play for it to be usable.
+We haven't built it yet, so we don't know. We can tell you what failed with the previous approach, though. It used pushrods driven by a shaft. The shaft took the torque from the handlebar through two undersized cardan joints, each held by a single small screw. The screws started eating into the metal rod and introduced far too much play for the steering to be usable.
 
 ---
 
@@ -63,7 +63,7 @@ Since we did not build it yet, we dont know. But we can tell you what failed wit
 
 - How much steering feel is lost to cable friction, and does it matter for confidence in traffic?
 - What is the safe inspection and replacement interval for the cable?
-- Probably more with did not think about yet
+- Probably others we haven't thought of yet
 
 **[Come help us find out.](/join/)**
 

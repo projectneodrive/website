@@ -16,37 +16,37 @@ We are an [EPFL MAKE for society](https://make.epfl.ch/projects) project.
 
 ## What we build
 
-We publish three kinds of thing. Research, complete vehicles and the modules they are made of.
+We publish three kinds of work: complete vehicles, the modules they are made of, and research.
 
 ### {{< icon "car" >}} [Vehicles](/vehicles/)
-Complete prototypes. Each one is a research instrument built to answer specifics questions, and judged on whether it answered it.
+Complete prototypes. Each one is a research instrument built to answer specific questions, and we judge it on whether it answered them.
 
 ### {{< icon "settings" >}} [Modules](/modules/)
-Drive, control, and energy subsystems that exist because buying them was blocked either by minimum order quantities, closed systems, or parts that arrive needing weeks of work. Documented so the next team doesn't have to repeat the exercise. We aim to design theses modules to be as generic as possible so that we can reuse them accross our experiment and avoid "reinventing the wheel" (pun intended).
+Drive, control and energy subsystems we built ourselves because buying them was blocked by minimum order quantities, closed systems, or parts that arrive needing weeks of work. We document them so the next team doesn't have to repeat the exercise, and we design them to be as generic as possible so we can reuse them across our experiments instead of "reinventing the wheel" (pun intended).
 
 ### {{< icon "terminal" >}} [Research](/research/)
-Our tools, data and findings. Software for questions this category has no answers to. From enclosure shape optimisation, routing and path planning for vehicles that fit neither bikes nor cars, modal shift estimation and the measurements that come out of using them.
+Our tools, data and findings. The software covers questions that existing tools don't answer for this kind of vehicle: enclosure shape optimisation, routing for vehicles that are neither bikes nor cars, and modal shift estimation. The measurements we collect with these tools will be published here too.
 
 ---
 
 ## [Why we build it that way](/why/)
 
-Seven chapters of reasoning, worked out in order.
+Seven chapters explaining the reasoning behind the project, in the order we worked it out.
 
 ### {{< icon "alert-circle" >}} [Chapter 1: The Problem](/problem/)
 Why cars are inefficient, polluting, and overkill for most trips.
 
 ### {{< icon "compass" >}} [Chapter 2: Our Approach](/approach/)
-How we're bridging the gap toward sustainable personal mobility.
+Why we build a series of light intermediate vehicles and test them with real users, instead of designing one ideal vehicle.
 
 ### {{< icon "users" >}} [Chapter 3: Designing for Humans](/humans/)
-Understanding what people actually need from their transportation.
+The needs, many of them hard to measure, that decide whether people actually use a mode of transport.
 
 ### {{< icon "scale" >}} [Chapter 4: Living Within Limits](/limits/)
-Working within the constraints of resources and sustainability.
+The climate, material and land limits a vehicle has to respect, and why electrification alone does not meet them.
 
 ### {{< icon "zap" >}} [Chapter 5: The Laws of Physics](/physics/)
-The fundamental principles that shape vehicle design.
+How mass, speed, aerodynamics and battery size set a vehicle's energy use and its danger to others.
 
 ### {{< icon "trending-up" >}} [Chapter 6: Making It Viable](/economic/)
 The economic conditions under which this could work, and the threshold that disqualifies it.
@@ -56,7 +56,6 @@ The barriers that prevent a small team from just buying the parts, and what we d
 
 ---
 
-## Join the Movement
+## Build with us
 
-**Want to help rethink mobility?**  
-[Build with us →](/join/)
+If you want to help, [here is how to get in touch →](/join/)

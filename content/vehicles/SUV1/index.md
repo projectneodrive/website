@@ -4,11 +4,11 @@ weight: 10
 url: "/vehicles/SUV1/"
 ---
 
-**Status:** built between mars and june 2026 · barely rolling · superseded
+**Status:** built between March and June 2026 · barely rolling · superseded
 
 A four-wheeled, metre-wide vehicle on a foam-cored glass fibre composite frame, with two 20-inch hub motors, a self-built LFP pack, and no mechanical link between the pedals and the road. The first thing this project made that could be sat in and moved.
 
-It did not work well. It worked well enough to teach us what building a vehicle imply and to test our submodules, which was the point.
+It did not work well. It worked well enough to teach us what building a vehicle involves and to test our submodules, which was the point.
 
 {{< figure src="/vehicles/SUV1/img/vehicleReady.jpeg" alt="SUV1 complete, with a rider seated at the handlebar in the workshop" caption="SUV1 finished, in June 2026. Composite plate, four eggshells over the wheels, wooden seat box, pedal assembly in the plywood box ahead of the seat, and a wiring loom still in the open." class="center" >}}
 
@@ -38,7 +38,7 @@ The requirements the vehicle was designed against, and which still govern the ne
 | Weather | Offer protection from it |
 | Homologation | None required |
 
-The width and mass limits are what keep the vehicle inside the Swiss light-electric-vehicle and e-bike envelope (LCR, OETV, OCR), and that segment's main practical advantage at this stage is that **nothing needs to be homologated.** We do not claim compliance as the prototype was never certified against anything but design decisions are meant to stay compatible in principle, because losing that property would cost us years and a lot of money we dont have to homologate a prototype.
+The width and mass limits are what keep the vehicle inside the Swiss light-electric-vehicle and e-bike envelope (LCR, OETV, OCR), and that segment's main practical advantage at this stage is that **nothing needs to be homologated.** We do not claim compliance, since the prototype was never certified against anything. Design decisions are meant to stay compatible in principle, because losing that property would mean homologating a prototype, which would cost us years and a lot of money we don't have.
 
 ---
 
@@ -72,7 +72,7 @@ The material also came from the constraint: the fibre, foam and resin were **lef
 | Motors | 2 × FH212 hub motor, 250 W nominal each |
 | Battery | 15S3P LFP, EVE 20 Ah cells — 48 V, 60 Ah, 2.88 kWh, in an off-the-shelf tool box |
 | Controllers | Generic off-the-shelf motor drivers |
-| Pedals | DIY pedal generator with a bougth pedal gearbox, resulting in no chain and no mechanical path to the wheel |
+| Pedals | DIY pedal generator with a bought pedal gearbox, resulting in no chain and no mechanical path to the wheel |
 | Brakes | Mechanical bicycle disc brakes, four corners, cable-operated |
 | Steering | Mechanical, cardan based, ~9 kg including handlebar |
 | Mass | **~120 kg complete** against an 80 kg target |
@@ -102,19 +102,19 @@ Shares are against the as-built ~120 kg. The plate alone is **34% of the mass th
 
 ## What we learned
 
-**Mass is not distributed where a car-shaped intuition puts it.** The battery and motors together are 32 kg, thats only a quarter of the vehicle. The structure is 57 kg. On a vehicle this small, the *frame and its brackets* are the mass problem, not the powertrain.
+**Mass is not distributed where a car-shaped intuition puts it.** The battery and motors together are 32 kg, only about a quarter of the vehicle. The structure is 57 kg. On a vehicle this small, the *frame and its brackets* are the mass problem, not the powertrain.
 
-**The eggshells cost more than they look like they should.** They do three jobs at once: structural node, fork mount, mudguard and at 7.4 kg each, with a kilogram of steel hardpoint inside, four of them outweigh the plate they attach to. Combining functions into one part felt efficient but the implementation need refinement.
+**The eggshells cost more than they look like they should.** They do three jobs at once: structural node, fork mount, mudguard and at 7.4 kg each, with a kilogram of steel hardpoint inside, four of them outweigh the plate they attach to. Combining functions into one part felt efficient, but the implementation needs refinement.
 
 **Resin fraction dominated the plate CO2 impact.** 9 kg of fibre, 9 kg of foam, and 9 kg of resin. A third of the primary structure is matrix, which is the signature of infusing a large flat part with drilled flow holes. Some weight and material reduction is easy here.
 
-**"Barely rolling" is a systems statement, not a structural one.** The chassis is way more sturdier than it need to be. What stopped it being a usable vehicle was the steering, the missing enclusure around it, the ergonomics and the lightning. For the steering, the issue was rooted in poor engineering that introduced a massive ammount of backlash when steering which made the vehicle hard to control.
+**"Barely rolling" is a systems statement, not a structural one.** The chassis is much sturdier than it needs to be. What stopped it from being a usable vehicle was the steering, the missing enclosure, the ergonomics and the lighting. The steering problem came from poor engineering that introduced a massive amount of backlash, which made the vehicle hard to control.
 
 ---
 
 ## What we cannot tell you
 
-We wanted a life-cycle assessment of our own vehicle but it would not make much sense without an expected life. Plus we would be missing a lot of data as a lot of material was donated from leftover of unknown origin. If we made in volume, we would likely have found a much different way to do it which might not be comparable to the impact of this prototype.
+We wanted a life-cycle assessment of our own vehicle, but it would not mean much without an expected lifespan. We would also be missing a lot of data, because much of the material was donated leftovers of unknown origin. And if we built the vehicle in volume, we would probably do it in a very different way, so the impact of this prototype might not be comparable anyway.
 
 - **Motors:** FH212 hub motors, bought second-hand-channel in Neuchâtel, brought to Lausanne by train. Supplied from Canada (Grin), most likely manufactured in China (9 Continent). How they travelled China → Canada → Neuchâtel is unknown.
 - **Cells:** EVE LFP, made most likely in China, shipped to the Netherlands, posted to Switzerland.
@@ -126,11 +126,11 @@ We wanted a life-cycle assessment of our own vehicle but it would not make much 
 
 ## What it produced
 
-The most durable output of SUV1 is not the vehicle. It is the realisation that a chassis is the *easy* part, and that the project was blocked on components nobody sells.
+The most lasting result of SUV1 was the realisation that a chassis is the *easy* part, and that the project was blocked on components nobody sells.
 
-That is the origin of [Chapter 7](/missing-layer/) and of most of the [modules](/modules/): the [corner module](/modules/corner-module/) exists so the next chassis does not have to solve suspension and drive again; [steer-by-wire](/modules/steer-by-wire/) exists so it does not have to solve steering geometry either. The [battery pack](/modules/battery/) founding principle turned out sound but it turned out too heavy to be convenient for the trials. The generic motor drivers it rolled on are precisely what [open FOC firmware](/modules/foc-firmware/) exists to replace: they turned the motors forward, and thats about it, they where not intended for this scenario and as much as they work, they are lacking in finish.
+That is the origin of [Chapter 7](/missing-layer/) and of most of the [modules](/modules/): the [corner module](/modules/corner-module/) exists so the next chassis does not have to solve suspension and drive again; [steer-by-wire](/modules/steer-by-wire/) exists so it does not have to solve steering geometry either. The principles behind the [battery pack](/modules/battery/) turned out to be sound, but the pack is too heavy to be convenient for the trials. The generic motor drivers it rolled on are what [open FOC firmware](/modules/foc-firmware/) exists to replace: they turned the motors forward and that's about it. They were not designed for this use, and although they work, they lack finish.
 
-Judged as a vehicle, SUV1 is a poor one. Judged as a research instrument, it did its job: it told us what to build, and it made the case for building modules before vehicles.
+SUV1 is a poor vehicle, but it did what a research instrument should: it told us what to build next, and it made the case for building modules before vehicles.
 
 ---
 

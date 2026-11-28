@@ -4,30 +4,24 @@ weight: 20
 url: "/approach/"
 ---
 
-We start from a simple observation:  
-for most daily trips, neither cars nor bikes fully match human needs.
+We start from a simple observation: for most daily trips, neither a car nor a bike fully matches what people need.
 
-Cars provide comfort, protection, and a sense of safety but at a high environmental and spatial cost.  
-Bikes are extremely efficient but often fail on comfort, cargo capacity, weather protection, perceived safety in traffic, and require physical effort.
+A car gives comfort, protection and a sense of safety, at a high environmental and spatial cost.  
+A bike is extremely efficient, but it often falls short on comfort, cargo capacity, weather protection and perceived safety in traffic, and it requires physical effort.
 
-Neodrive explores what exists **between** these two extremes, deliberately seeking a **balance between user needs and environmental limits**.  
-We aim not for perfection in one dimension, but for a thoughtful compromise that serves people **and** the planet.
-We aim to operate as close as possible to true needs without indulging in excess.
+Neodrive explores the vehicles that could sit **between** these two extremes, and tries to strike a **balance between user needs and environmental limits**. We are not trying to be the best on any single dimension. We are looking for a compromise that works for people **and** the planet, staying as close as possible to real needs without adding more than they require.
 
-Rather than designing a single “perfect” vehicle, we treat Neodrive as a **research project**.  
-We develop **light, intermediate vehicles**, iterate on their design, and test them with real users in real conditions.
+Instead of designing a single “perfect” vehicle, we run Neodrive as a **research project**. We build **light, intermediate vehicles**, change their design from one iteration to the next, and test them with real users in real conditions.
 
-Each iteration is an experiment.  
-By changing geometry, weight, enclosure, assistance, or usability details, we study how design choices influence **modal choice**, comfort, confidence, and day-to-day practicality.
+Each iteration is an experiment. By changing the geometry, weight, enclosure, assistance or small usability details, we study how design choices affect **modal choice**, comfort, confidence and day-to-day practicality.
 
-Scaling mobility isn’t just a design challenge. It’s a race against systemic inertia. Infrastructure such as high-quality cycling networks evolves at a glacial pace, and the climate cannot wait any longer. Products like Tesla have shown that rapid adoption is possible: even if electric cars only (very) partially reduce emissions, they replaced a significant portion of conventional vehicles in a few years. Neodrive takes a similar approach for urban mobility: by bypassing slow-moving political and infrastructural barriers, we aim to offer a fast-deploying, practical solution that reduces car dependence today, especially in contexts where alternatives aren’t practical or viable.
+Speed of adoption matters too. Infrastructure such as high-quality cycling networks evolves very slowly, and the climate cannot wait that long. Tesla showed that a new kind of vehicle can spread quickly: electric cars only (very) partially reduce emissions, but they replaced a significant share of conventional cars within a few years. Neodrive applies the same idea to urban mobility. A vehicle that people can simply buy and use does not have to wait for political or infrastructure change, so it can reduce car dependence now, especially where the existing alternatives are not practical or viable.
 
-Our goal is not only to build a better vehicle, but to understand **what actually helps people shift away from car dependency** **without exceeding planetary limits**.
+Building a better vehicle is only part of the goal. We want to understand **what actually helps people rely less on their car** **without exceeding planetary limits**.
 
-We do this work openly.  
-Designs, results, and failures are shared publicly, so others can learn, adapt, and build upon them.
+We do this work openly. Designs, results and failures are published so that others can learn from them, adapt them and build on them.
 
-**Neodrive is guided by compromise**: no single metric dominates, and every design choice balances comfort, safety, usability, efficiency, and sustainability.
+No single metric decides a design choice. Every one of them is a **compromise** between comfort, safety, usability, efficiency and sustainability.
 
 ---
 

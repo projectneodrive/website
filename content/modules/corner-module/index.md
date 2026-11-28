@@ -4,7 +4,7 @@ weight: 10
 url: "/modules/corner-module/"
 ---
 
-**Status:** First iterration working · in redesign
+**Status:** first iteration working · in redesign
 
 A self-contained corner unit: hub motor, disc brake, and suspension fork, bolted together as one replaceable assembly.
 
@@ -16,13 +16,13 @@ A self-contained corner unit: hub motor, disc brake, and suspension fork, bolted
 
 We could buy every part of this module off the shelf, and did. Suspension forks, disc brakes, and hub motors are all mature bicycle commodities, available in quantity one, with datasheets, from suppliers who will still exist in ten years. Nothing here was hard to source.
 
-What nobody sells is the **assembly**. Car suppliers sell corner modules but it's still not mainstream; none exist at this scale, and none are designed to be moved between chassis. So this module is using parts that are already standard in a way that is modular in easy to integrate on chassus we did not think about yet.
+What nobody sells is the **assembly**. Car suppliers sell corner modules, but they are still not mainstream, none exist at this scale, and none are designed to be moved between chassis. This module combines parts that are already standard into a unit that is easy to fit to chassis we haven't designed yet.
 
 ---
 
 ## What we built
 
-We built a bike fork with a front hub motors, standard disk brake. Our first attempt was to have a classical steering with pushrod but this require adaptation for every chassis. we are now working on a custom part to use brake line to transmit the steering input and turn the fork.
+We built a bike fork with a front hub motor and a standard disc brake. Our first attempt used classical pushrod steering, but that needs adapting for every chassis. We are now working on a custom part that uses a brake line to transmit the steering input and turn the fork.
 
 ## Why it is built this way
 
@@ -39,7 +39,7 @@ The choice also happens to satisfy the repairability requirement from [Making It
 
 - Does a bicycle fork survive the loads of a vehicle several times a bicycle's mass, over years rather than seasons?
 - How much does unsprung mass from the hub motor cost us in comfort and grip?
-- How can we improve the interface to the chassis (its suboptimal)
+- How can we improve the interface to the chassis? (The current one is suboptimal.)
 
 **Interested in any of these? [Come talk to us.](/join/)**
 

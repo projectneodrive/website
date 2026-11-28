@@ -4,9 +4,9 @@ weight: 30
 url: "/modules/"
 ---
 
-Every module on this page exists because **buying it turned out to be blocked.** Rarely because the thing does not exist usually because it is sold only to businesses ordering hundreds, or arrives undocumented and needs weeks of work before it runs, or comes locked inside a system we are not allowed to modify.
+Every module on this page exists because **buying it turned out to be blocked.** The part itself usually exists. It is sold only to businesses ordering hundreds, or it arrives undocumented and needs weeks of work before it runs, or it comes locked inside a system we are not allowed to modify.
 
-[Chapter 7](/missing-layer/) explain the barriers. These pages document our attempt to get past them.
+[Chapter 7](/missing-layer/) explains these barriers. The pages below document how we are trying to get past them.
 
 Each module is documented so that someone else can build it without talking to us: what it does, what it weighs, what it cost, what interfaces it exposes, what failed, and how to reproduce it.
 

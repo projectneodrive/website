@@ -4,7 +4,7 @@ weight: 30
 url: "/research/modal-shift-sim/"
 ---
 
-**Status:** in development, expected for january 2027
+**Status:** in development, expected for January 2027
 
 Estimating how many car trips an intermediate vehicle could realistically absorb, and what that would mean in emissions, energy, and material terms.
 
@@ -25,7 +25,7 @@ The specific question is narrow and answerable: **given the actual distribution 
 
 This simulation produces an **upper bound**, not a measurement. It says how many trips *could* be substituted, which is a different and much easier question than how many *would* be.
 
-The measurement is described in [Chapter 2](/approach/): real vehicles, real users who are not us, logbooks and GPS traces over weeks and months. That data is one of the thing this field lacks, and it is the thing we would like to contribute to.
+The measurement is described in [Chapter 2](/approach/): real vehicles, real users who are not us, logbooks and GPS traces over weeks and months. That data is one of the things this field lacks, and it is what we would most like to contribute.
 
 The simulation's real job is to tell us **what to measure, and where the answer is most uncertain**, so that when vehicles do go out on loan, the trials are pointed at the questions that matter.
 
