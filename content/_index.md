@@ -16,22 +16,20 @@ We are an [EPFL MAKE for society](https://make.epfl.ch/projects) project.
 
 ## What we build
 
-We publish three kinds of work: complete vehicles, the modules they are made of, and research.
+We publish three kinds of work: complete vehicles, the modules they are made of, and research on this kind of vehicle and the transport system around it.
 
 ### {{< icon "car" >}} [Vehicles](/vehicles/)
-Complete prototypes. Each one is a research instrument built to answer specific questions, and we judge it on whether it answered them.
+These are our complete prototypes. Each one is a research instrument built to answer specific questions.
 
 ### {{< icon "settings" >}} [Modules](/modules/)
-Drive, control and energy subsystems we built ourselves because buying them was blocked by minimum order quantities, closed systems, or parts that arrive needing weeks of work. We document them so the next team doesn't have to repeat the exercise, and we design them to be as generic as possible so we can reuse them across our experiments instead of "reinventing the wheel" (pun intended).
+These are the drive, control and energy subsystems we built ourselves, because buying them was not doable due to minimum order quantities or closed systems or lack of decent documentation. We document them with the hope that next team doesn't have to repeat the exercise, and we design them to be as generic as possible so we can reuse them across our experiments instead of "reinventing the wheel" everytime (pun intended).
 
 ### {{< icon "terminal" >}} [Research](/research/)
-Our tools, data and findings. The software covers questions that existing tools don't answer for this kind of vehicle: enclosure shape optimisation, routing for vehicles that are neither bikes nor cars, and modal shift estimation. The measurements we collect with these tools will be published here too.
+Part of our research is technical: software that finds the lowest-drag enclosure shape, and a router for vehicles that are neither bikes nor cars. The other part looks at the system around the vehicle: how many car trips a véli could realistically replace and what that would mean for emissions, and, once outside riders use our vehicles, how their travel habits actually change. This work builds on the sociology and economics set out in the [Why](/why/) chapters, from Kaufmann's motility framework to the cost of a household's second car. The data we collect will be published here as well.
 
 ---
 
 ## [Why we build it that way](/why/)
-
-Seven chapters explaining the reasoning behind the project, in the order we worked it out.
 
 ### {{< icon "alert-circle" >}} [Chapter 1: The Problem](/problem/)
 Why cars are inefficient, polluting, and overkill for most trips.

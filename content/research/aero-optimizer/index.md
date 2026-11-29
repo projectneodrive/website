@@ -7,7 +7,7 @@ url: "/research/aero-optimizer/"
 **Status:** in development · runs end to end today · source: **[projectneodrive/aero-drag-tool](https://github.com/projectneodrive/aero-drag-tool)**
 <!-- TODO: last updated -->
 
-Given an STL describing the volume that must fit inside (people, cargo, wheels, mechanism), search for the enclosure shape that minimises drag area.
+Given an STL describing the volume that must fit inside (people, cargo, wheels, mechanism), the tool searches for the enclosure shape that minimises drag area.
 
 {{< figure src="/research/aero-optimizer/img/04-shell.png" alt="The aero drag tool GUI: an orange payload of a reclined rider envelope and three wheels, wrapped in the blue single-body shell the tool derived around it, with shell measurements on the right" caption="A shape run: the imported payload in orange, the single closed shell the tool derived around it in blue. The right-hand panel reports the frontal area that actually sets drag, the closing radius that merged three separate bodies into one, and whether the shell still encloses the payload." class="center" >}}
 
@@ -25,7 +25,7 @@ Automotive CFD workflows assume a styling department, a wind tunnel, and a shape
 
 The code lives at **[github.com/projectneodrive/aero-drag-tool](https://github.com/projectneodrive/aero-drag-tool)**. It is a Python tool with a browser GUI (FastAPI + three.js) and a command line, and it drives real CFD underneath rather than a correlation: OpenFOAM 13 and SU2 are both wired in, and running the same case through both is the cheapest cross-check we have on our own numbers. Solvers ship as containers, so `docker compose up web` is the whole install.
 
-The loop is:
+A run goes through four steps:
 
 1. **Import the payload** as an STL — the volume that must fit inside — and set wind speed, ride height and attitude.
 2. **Solve the baseline.** Drag force and drag coefficient over a speed range, with Cd·A as the headline. Frontal area is measured by rasterising the silhouette and taking the union, so non-convex shapes and gaps between bodies are counted honestly instead of being smoothed over by a convex hull.

@@ -6,7 +6,7 @@ url: "/modules/battery/"
 
 **Status:** built · in use
 
-15S3P LiFePO4, 2.88 kWh, assembled from bare cells with bolted bus bars and a commercial BMS.
+The pack is 15S3P LiFePO4, 2.88 kWh, assembled from bare cells with bolted bus bars and a commercial BMS.
 
 ---
 
@@ -54,8 +54,6 @@ This is the ecodesign argument from [Chapter 7](/missing-layer/) applied concret
 [Chapter 5](/physics/) argues for small batteries: most daily trips are 20–50 km, and oversized packs carry a real mass and material penalty. At the 10–20 Wh/km this class of vehicle should achieve, 2.88 kWh is roughly 150–290 km of range. That is several times our own stated design point.
 
 **The pack was sized by charge current, not by range.**
-
-The chain of reasoning went like this:
 
 1. We had never built a pack before, so we wanted comfortable margins everywhere to minimise the risk of our first pack going through a rapid unscheduled disassembly accompanied by a thermal event.
 2. The cells are EVE 20 Ah LiFePO4, rated 4C for 30-second discharge bursts. They are cheap and available in single quantities from a normal retailer, which, as [Chapter 7](/missing-layer/) argues, is the reason we could build this at all.

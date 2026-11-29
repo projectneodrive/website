@@ -6,7 +6,7 @@ url: "/research/modal-shift-sim/"
 
 **Status:** in development, expected for January 2027
 
-Estimating how many car trips an intermediate vehicle could realistically absorb, and what that would mean in emissions, energy, and material terms.
+This simulation estimates how many car trips an intermediate vehicle could realistically absorb, and what that would mean in emissions, energy and materials.
 
 ---
 

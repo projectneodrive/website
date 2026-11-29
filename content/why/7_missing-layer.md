@@ -6,7 +6,7 @@ url: "/missing-layer/"
 
 The previous chapter concluded that we cannot out-car the car, and that the project depends on reusing existing industrial ecosystems instead of inventing our own.
 
-This chapter describes what happened when we tried. For this class of vehicle, **the ecosystem is closed to anyone buying fewer than a few hundred units**, and even when it does let you in, what you get still needs a lot of work before it is usable.
+When we tried, we found that for this class of vehicle **the ecosystem is closed to anyone buying fewer than a few hundred units**, and even when it does let you in, what you get still needs a lot of work before it is usable.
 
 ---
 

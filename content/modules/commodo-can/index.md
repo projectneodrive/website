@@ -6,7 +6,7 @@ url: "/modules/commodo-can/"
 
 **Status:** in development, expected for January 2027
 
-Handlebar controls and throttle, published on a CAN bus. One bus, one connector, an arbitrary number of inputs.
+This module puts the handlebar controls and throttle on a CAN bus, so that a single bus and a single connector can carry any number of inputs.
 
 ---
 

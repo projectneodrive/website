@@ -7,9 +7,9 @@ url: "/modules/pedal-by-wire/"
 **Status:** in development
 <!-- TODO: last updated -->
 
-Chainless pedal generation: the rider turns a generator, the generator charges the pack, and the motor drives the wheel. This leaves us free to put the pedals wherever we need them.
+With chainless pedal generation, the rider turns a generator, the generator charges the pack, and the motor drives the wheel. This leaves us free to put the pedals wherever we need them.
 
-Built from a large drone BLDC motor and a gearbox, because the commercial version is unobtainium.
+We built ours from a large drone BLDC motor and a gearbox, because the commercial version is unobtainium.
 
 ---
 
@@ -29,7 +29,7 @@ We found three suppliers. **All three sell business-to-business only, and none o
 | [Cixi PERS](https://www.cixi.life/fr/technologie-pers) | None. Documentation is behind an NDA. | ~10 kCHF development kit |
 | [Schaeffler Free Drive](https://www.schaeffler.de/en/products-and-solutions/powertrain-chassis/free-drive-generator/) | None. Sparse online presence beyond the product page. | Contact form |
 
-No torque curve, no efficiency figure, no cadence range, no mass, no mechanical interface. Every route to a specification runs through a salesperson.
+None of them publishes a torque curve, an efficiency figure, a cadence range, a mass or a mechanical interface, so every route to a specification runs through a salesperson.
 
 **Cixi is the only one we actually pursued, and the answer was unambiguous: a development kit we could not afford, for a part whose unit price is probably closer to 1 000 CHF**, with the documentation needed to integrate it available only under NDA. That is an entirely reasonable offer to a manufacturer planning a production run. It does not work for a team asking whether the concept is worth pursuing at all. An NDA on the datasheet would also stop us from publishing what we learned, and it is incompatible with our commitment to repairability.
 
@@ -77,13 +77,13 @@ Once the pedals are understood as an ergonomic and health system rather than a d
 
 **Packaging freedom.** A chain line is a hard geometric constraint running the length of the vehicle, forcing the pedals, the seat, and the driven wheel into a fixed relationship. Without it, seat and pedal positions become independent, and that ergonomic freedom is what decides whether people will use the vehicle at all.
 
-**Drivetrain simplicity.** No chain, no derailleur, no chain wear, no chain line maintenance, nothing oily exposed to weather along the length of the vehicle.
+**Drivetrain simplicity.** There is no chain or derailleur to wear out or maintain, and nothing oily is exposed to the weather along the length of the vehicle.
 
 ---
 
 ## The counter-argument
 
-The efficiency objection is answered above. The **repairability** objection is not.
+We answered the efficiency objection above, but the **repairability** objection still stands.
 
 A chain is the most universally serviceable component in transport history. A generator and gearbox are not, and [Making It Viable](/economic/) is explicit that repairability is a disqualifier rather than a trade-off. A twenty-year vehicle whose pedal system cannot be fixed by a bike shop in 2045 has a real problem, and choosing commodity parts for the generator is still an open challenge.
 

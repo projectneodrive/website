@@ -4,9 +4,7 @@ weight: 20
 url: "/vehicles/"
 ---
 
-Complete vehicles, as opposed to the [modules](/modules/) they are assembled from.
-
-There is only one so far, and this page will say so until that changes.
+This section is for complete vehicles, as opposed to the [modules](/modules/) they are assembled from. There is only one so far, and this page will say so until that changes.
 
 Each vehicle is a **research instrument, not a product**. Its job is to answer specific questions, and we judge it on whether it answered them, not on whether it is finished, pretty or reliable. We publish what broke, because [Chapter 2](/approach/) commits us to publishing failures and because the failures are where the information is.
 

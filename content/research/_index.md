@@ -4,8 +4,6 @@ weight: 40
 url: "/research/"
 ---
 
-The instruments, the data, and the findings.
-
 [Vehicles](/vehicles/) and [modules](/modules/) are what we build. This section holds what we **learned** and the tools we developed along the way, and it is the part of the project meant to outlive it. The vehicles will be superseded; we hope the results won't be.
 
 

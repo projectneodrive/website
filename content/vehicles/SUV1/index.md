@@ -6,7 +6,7 @@ url: "/vehicles/SUV1/"
 
 **Status:** built between March and June 2026 · barely rolling · superseded
 
-A four-wheeled, metre-wide vehicle on a foam-cored glass fibre composite frame, with two 20-inch hub motors, a self-built LFP pack, and no mechanical link between the pedals and the road. The first thing this project made that could be sat in and moved.
+SUV1 is a four-wheeled, metre-wide vehicle on a foam-cored glass fibre composite frame, with two 20-inch hub motors, a self-built LFP pack, and no mechanical link between the pedals and the road. It was the first thing this project made that could be sat in and moved.
 
 It did not work well. It worked well enough to teach us what building a vehicle involves and to test our submodules, which was the point.
 
@@ -16,17 +16,17 @@ It did not work well. It worked well enough to teach us what building a vehicle 
 
 ## The question it was built to answer
 
-Whether a skateboard composite structure at this scale could carry a rider and a drivetrain at acceptable mass.
+We wanted to know whether a skateboard composite structure at this scale could carry a rider and a drivetrain at an acceptable mass.
 
 The answer is **no, not as built.** The target was 80 kg empty. It came out around 120 kg, and the structure alone (plate plus wheel-attachment shells) accounts for roughly 57 kg of that, about half the vehicle.
 
-Secondarily, and more usefully in hindsight: **what does a team need before it can build a vehicle at all?** The answer turned out to be most of the [modules](/modules/), which did not exist yet.
+A second question turned out to be more useful in hindsight: **what does a team need before it can build a vehicle at all?** The answer turned out to be most of the [modules](/modules/), which did not exist yet.
 
 ---
 
 ## What it had to do
 
-The requirements the vehicle was designed against, and which still govern the next one:
+The vehicle was designed against these requirements, which still apply to the next one:
 
 | | |
 |---|---|
@@ -44,7 +44,7 @@ The width and mass limits are what keep the vehicle inside the Swiss light-elect
 
 ## Why composite
 
-Honestly: because the vehicle was built through a composites course (CIVIL-464), and the coursework required a composite structure.
+Honestly, it is composite because the vehicle was built through a composites course (CIVIL-464), and the coursework required a composite structure.
 
 That is worth stating plainly rather than reverse-engineering a design rationale. It was a real constraint that produced real learning, and it is not the constraint we would choose. [Making It Viable](/economic/) argues for commodity materials and capital-light production, and a hand-laid foam-and-glass structure is neither cheap to reproduce nor easy to repair at the roadside. A production vehicle would not be built this way.
 

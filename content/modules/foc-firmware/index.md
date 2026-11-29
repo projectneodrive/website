@@ -6,7 +6,7 @@ url: "/modules/foc-firmware/"
 
 **Status:** in development
 
-Firmware for cheap field-oriented control boards, tuned for e-bike hub motors, so that a kW-class drive can be commanded and instrumented instead of merely switched on.
+We are writing firmware for cheap field-oriented control boards, tuned for e-bike hub motors, so that a kW-class drive can be commanded and instrumented instead of merely switched on.
 
 Of everything in this project, **this is the contribution we expect to outlast the rest.**
 

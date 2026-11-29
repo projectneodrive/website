@@ -6,7 +6,7 @@ url: "/research/routing/"
 
 **Status:** in development
 
-Navigation for vehicles that are neither bicycles nor cars: wider than a bike, slower uphill, faster downhill, and stopped by obstacles no existing router models.
+We are building navigation for vehicles that are neither bicycles nor cars. They are wider than a bike, slower uphill and faster downhill, and they get stopped by obstacles that no existing router models.
 
 ---
 

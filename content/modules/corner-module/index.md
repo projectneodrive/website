@@ -6,7 +6,7 @@ url: "/modules/corner-module/"
 
 **Status:** first iteration working · in redesign
 
-A self-contained corner unit: hub motor, disc brake, and suspension fork, bolted together as one replaceable assembly.
+The corner module is a self-contained unit: a hub motor, a disc brake and a suspension fork, bolted together as one replaceable assembly.
 
 ---
 

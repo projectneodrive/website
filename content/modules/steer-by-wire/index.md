@@ -7,7 +7,7 @@ url: "/modules/steer-by-wire/"
 **Status:** in development
 <!-- TODO: last updated -->
 
-Steering transmitted by cable rather than by column: a capstan winding a brake line, so the steering input can sit anywhere on the chassis relative to the wheels.
+This module transmits steering by cable instead of a column: a capstan winds a brake line, so the steering input can sit anywhere on the chassis relative to the wheels.
 
 **"By wire" here is literal.** This is a mechanical cable system, not an electric one.
 

@@ -136,7 +136,7 @@ A véli struggles to justify itself unless it replaces specific trips that PT ha
 
 
 #### B) City-to-city commuter  
-Regular long-distance travel between major urban centres.
+People in this group travel regularly between major urban centres.
 
 - General pass (AG): **~450 CHF / month**
 - Car: generally high in total cost, with more stress and variability
@@ -148,7 +148,7 @@ Light vehicles do not compete here, economically or cognitively.
 
 
 #### C) Peri-urban or rural household  
-Dispersed activities, weaker public transport, overlapping schedules.
+Activities are spread out, public transport is weaker, and schedules overlap.
 
 - Public transport: limited, fragmented, and often **still paid for** (partial subscriptions, school passes)
 - Primary car: unavoidable
@@ -162,7 +162,7 @@ The second car exists as a **buffer against coordination failures**. Nobody keep
 In this scenario, economic substitution is only plausible if it replaces that *redundancy*.
 
 #### D) Fragmented household, mixed-mode commuting
-Several household members with overlapping but unaligned schedules. Some trips are local and frequent, others are occasional and long-distance.
+Several household members have overlapping but unaligned schedules. Some trips are local and frequent, others are occasional and long-distance.
 
 - Local PT (city zones): ~80–120 CHF / month × N local users
 - Long-distance passes (AG): ~450 CHF / month × M occasional commuters
