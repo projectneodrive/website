@@ -18,9 +18,9 @@ Every routing engine assumes you are one of three things: a car, a pedestrian or
 
 **Slope asymmetry.** Bicycle routers treat gradient roughly symmetrically and assume broadly consistent effort. For some vehicles it is not symmetric at all: they are **speed-capped on the flat and uphill by regulation and by available power, but not capped downhill**, where low drag and mass work in their favour. A steeper, longer route can genuinely be faster than a flatter, shorter one, which no bicycle router will ever suggest.
 
-**Effort model.** With [pedal-by-wire](/modules/pedal-by-wire/), the relationship between gradient, speed, and rider effort is a configurable parameter rather than a fixed physical fact. A router that does not know the assistance configuration cannot estimate travel time.
+**Effort model.** With [pedal-by-wire](/modules/pedal-by-wire/), the relationship between gradient, speed, and rider effort is configurable. A router that does not know the assistance configuration cannot estimate travel time.
 
-Together, these mean that the fastest and the *possible* routes for this vehicle differ systematically from both the bike route and the car route. Getting this wrong costs more than a detour: a rider blocked by a gate or sent up a hill the vehicle cannot climb at a reasonable speed learns that the vehicle does not work, which is exactly the adoption failure [Chapter 3](/humans/) is about.
+Together, these mean that the fastest and the *possible* routes for this vehicle differ systematically from both the bike route and the car route. When the router gets this wrong, a rider blocked by a gate or sent up a hill the vehicle cannot climb at a reasonable speed learns that the vehicle does not work, which is exactly the adoption failure [Chapter 3](/humans/) is about.
 
 ---
 

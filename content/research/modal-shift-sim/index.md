@@ -14,7 +14,7 @@ This simulation estimates how many car trips an intermediate vehicle could reali
 
 The whole project rests on a quantitative claim: that a meaningful fraction of car trips could be served by a much smaller vehicle, and that the resulting reduction in externalities is large enough to justify the effort.
 
-[Chapter 1](/problem/) states that claim. This tool is how we find out whether it survives contact with real mobility data instead of remaining an assertion.
+[Chapter 1](/problem/) states that claim. This tool is how we find out whether it holds up against real mobility data.
 
 The specific question is narrow and answerable: **given the actual distribution of trips (distance, purpose, chaining, territory, population density), what share falls inside the envelope this vehicle can serve, and what is displaced if it does?**
 

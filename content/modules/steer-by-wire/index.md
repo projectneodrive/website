@@ -31,7 +31,7 @@ We want to be clear about this, because "steer-by-wire" normally means electric 
 
 Electric steering brings a safety-critical control loop, redundancy requirements, a failure mode where loss of power means loss of steering, a future certification burden, and repairs that no bike shop can do. Every one of those contradicts [Making It Viable](/economic/).
 
-A capstan and a brake cable bring none of them. The load path is mechanical and continuous, it is inspectable by eye, the components are bicycle commodities available everywhere, the failure modes are the well-understood failure modes of cable (stretch, fray, corrosion, and cable stretch is gradual and audible rather than sudden), and it can be adjusted at the roadside with an Allen key.
+A capstan and a brake cable bring none of them. The load path is mechanical and continuous, it is inspectable by eye, the components are bicycle commodities available everywhere, the failure modes are the well-understood failure modes of cable (stretch, fray, corrosion, and cable stretch is gradual and audible), and it can be adjusted at the roadside with an Allen key.
 
 It is the low-tech answer. This is what [Chapter 6](/economic/) means by *appropriate technology*.
 
@@ -49,7 +49,7 @@ We are still working on it, so there is not much to write here yet.
 
 Combined with the [corner module](/modules/corner-module/), this is what makes the drive assembly **chassis-agnostic**. The corner unit brings its own suspension, braking, and propulsion; the capstan brings its own steering path. Between them, a chassis stops having to solve any of the hard mechanical problems and becomes purely a question of ergonomics, enclosure, and structure.
 
-That is a direct answer to a constraint from [Designing for Humans](/humans/): if seating position, entry and exit, visibility, and cargo layout are the variables that determine whether someone will actually use the vehicle, then those variables need to be **cheap to iterate on**. Every hour spent redesigning a steering linkage is an hour not spent on the thing that decides adoption.
+That is a direct answer to a constraint from [Designing for Humans](/humans/): if seating position, entry and exit, visibility, and cargo layout are the variables that determine whether someone will actually use the vehicle, then those variables need to be **cheap to iterate on**.
 
 ---
 

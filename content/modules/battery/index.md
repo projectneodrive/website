@@ -45,7 +45,7 @@ Building it ourselves also let us choose the chemistry.
 
 **Bolted, not welded.** Spot-welded nickel strip is standard practice and cheaper to assemble. It also makes the pack disposable: one bad cell and the pack is scrap, or requires destructive disassembly. Bolted terminals with bus bars mean **any single cell can be replaced with hand tools**, which is what makes a twenty-year pack conceivable rather than theoretical.
 
-This is the ecodesign argument from [Chapter 7](/missing-layer/) applied concretely: the pack should fail like a mechanical part, one replaceable element at a time, rather than dying whole.
+This is the ecodesign argument from [Chapter 7](/missing-layer/) applied concretely: the pack should fail like a mechanical part, one replaceable element at a time.
 
 ---
 

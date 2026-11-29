@@ -32,7 +32,7 @@ A run goes through four steps:
 3. **Derive a fairing.** The payload is wrapped in a single closed shell by an anisotropic morphological closing, stretched along the flow direction. A sweep finds the smallest closing radius that merges the payload into one body and builds there — every millimetre past that point is frontal area bought for nothing. Nose and tail taper are optional and adjustable.
 4. **Solve the shell and compare.** The shell opens as its own run; the headline tile reports its drag area and the change against the run it came from.
 
-Taper angles can be left to a heuristic, which shapes by rule in seconds, or handed to the *true loop*, which flies candidate shells through the solver and searches for the nose and tail angles this particular payload actually wants — rather than the ones a textbook assumes.
+Taper angles can be left to a heuristic, which shapes by rule in seconds, or handed to the *true loop*, which flies candidate shells through the solver and searches for the nose and tail angles this particular payload actually wants.
 
 {{< figure src="/research/aero-optimizer/img/03-baseline.png" alt="A solved baseline run: drag force and drag coefficient plotted over speed, with drag area Cd·A in the headline tile" caption="A solved baseline. The tool checks the Reynolds range before it trusts a single solve: where the range crosses the transitional band, Cd is not constant and scaling one solve as V² would misreport the ends of the curve, so it runs a speed sweep instead." class="center" >}}
 
@@ -40,7 +40,7 @@ Taper angles can be left to a heuristic, which shapes by rule in seconds, or han
 
 - **Wheels in motion are not modelled.** Wheels are static geometry sitting in the flow — no rotating wall, no moving ground plane. That is a real omission for a road vehicle, and the biggest one on the list.
 - One closed shell only. No separate pods, no open wheel arches.
-- CPU only, and meshing is serial, so a fine case is a coffee break rather than a click.
+- CPU only, and meshing is serial, so a fine case takes about a coffee break.
 - The SU2 path is incompressible RANS, which is fine at our speeds but not a general-purpose second opinion.
 
 ---

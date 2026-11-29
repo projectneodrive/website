@@ -4,7 +4,7 @@ weight: 40
 url: "/research/"
 ---
 
-[Vehicles](/vehicles/) and [modules](/modules/) are what we build. This section holds what we **learned** and the tools we developed along the way, and it is the part of the project meant to outlive it. The vehicles will be superseded; we hope the results won't be.
+[Vehicles](/vehicles/) and [modules](/modules/) are what we build. This section holds what we **learned** and the tools we developed along the way, and it is the part of the project meant to outlive it.
 
 
 ---
@@ -28,7 +28,7 @@ Estimating how many car trips an intermediate vehicle could actually absorb, and
 
 *Nothing published yet.*
 
-This is also the most important gap in the project. [Our approach](/approach/) argues that what this field lacks is not vehicle designs but **real usage data from people who are not us**: trip logbooks, GPS traces, and measured substitution rates over weeks and months of daily use.
+This is also the most important gap in the project. [Our approach](/approach/) argues that what this field lacks most is **real usage data from people outside the project**: trip logbooks, GPS traces, and measured substitution rates over weeks and months of daily use.
 
 Producing that data is the point of the whole exercise. When it exists, it will be published here in a form other people can re-analyse. We may also include results from other groups when time allows.
 

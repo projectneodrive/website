@@ -26,7 +26,7 @@ A bus looks like over-engineering for a handlebar with a few buttons. It pays of
 
 Every input added to an analogue harness is another wire the length of the vehicle, another connector, another failure point and another change to the controller. On a bus, an input is a node: it joins, announces itself, and every further change is made in software.
 
-The bus is also what makes the vehicle **measurable**. The logbook-and-GPS validation method described in [Chapter 2](/approach/) needs vehicle data, and a bus means a logger is just another node rather than a wiring harness modification.
+The bus is also what makes the vehicle **measurable**. The logbook-and-GPS validation method described in [Chapter 2](/approach/) needs vehicle data, and a bus means a logger is just another node on the bus.
 
 ---
 
