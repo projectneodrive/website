@@ -23,11 +23,11 @@ The specific question is narrow and answerable: **given the actual distribution 
 
 ## How this connects to the real validation
 
-This simulation produces an **upper bound**, not a measurement. It says how many trips *could* be substituted, which is a different and much easier question than how many *would* be.
+This simulation produces an **upper bound**. It says how many trips *could* be substituted, which is a much easier question than how many *would* be.
 
-The measurement is described in [Chapter 2](/approach/): real vehicles, real users who are not us, logbooks and GPS traces over weeks and months. That data is one of the things this field lacks, and it is what we would most like to contribute.
+The measurement is described in [Chapter 2](/approach/): vehicles lent to users outside the project, with logbooks and GPS traces over weeks and months. That data is one of the things this field lacks, and it is what we would most like to contribute.
 
-The simulation's real job is to tell us **what to measure, and where the answer is most uncertain**, so that when vehicles do go out on loan, the trials are pointed at the questions that matter.
+The simulation tells us **what to measure, and where the answer is most uncertain**, so that when vehicles go out on loan, the trials target those questions.
 
 ---
 

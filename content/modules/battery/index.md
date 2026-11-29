@@ -14,9 +14,9 @@ The pack is 15S3P LiFePO4, 2.88 kWh, assembled from bare cells with bolted bus b
 
 *[Barrier 3](/missing-layer/): sold only as a closed system.*
 
-E-bike batteries are easy to buy and impossible to build on. They are sold as part of a matched drive system, in a proprietary case, with a proprietary mount, communicating over a proprietary protocol with a controller you also cannot modify. Capacity, voltage, and chemistry are whatever the vendor decided.
+E-bike batteries are easy to buy but hard to build a custom vehicle around. They are sold as part of a matched drive system, with a proprietary case, mount and communication protocol, and a controller you cannot modify either. Capacity, voltage, and chemistry are whatever the vendor decided.
 
-Buying one was entirely possible. It would have meant either accepting a closed system or paying for a much more expensive one with the features we needed. We are students, so our hours are free :) It also taught us how to build a battery, which is nice in itself.
+We could have bought one. It would have meant either accepting a closed system or paying for a much more expensive one with the features we needed. We are students, so our hours are free :) It also taught us how to build a battery, which is nice in itself.
 
 Building it ourselves also let us choose the chemistry.
 
@@ -41,9 +41,9 @@ Building it ourselves also let us choose the chemistry.
 
 ## Why LiFePO4, and why bolted
 
-**Chemistry.** LFP removes cobalt from the bill of materials entirely, which addresses the conflict-mineral concern raised in [Living Within Limits](/limits/). It also tolerates abuse far better than NMC, has a longer cycle life, and fails far less energetically, which matters on a vehicle that carries a person and will be charged in a garage. The cost is energy density, which is a trade worth making on a vehicle designed around sufficiency rather than range.
+**Chemistry.** LFP removes cobalt from the bill of materials entirely, which addresses the conflict-mineral concern raised in [Living Within Limits](/limits/). It also tolerates abuse far better than NMC, has a longer cycle life, and fails far less energetically, which matters on a vehicle that carries a person and will be charged in a garage. The cost is energy density, which is a trade worth making on a vehicle that only needs a short range.
 
-**Bolted, not welded.** Spot-welded nickel strip is standard practice and cheaper to assemble. It also makes the pack disposable: one bad cell and the pack is scrap, or requires destructive disassembly. Bolted terminals with bus bars mean **any single cell can be replaced with hand tools**, which is what makes a twenty-year pack conceivable rather than theoretical.
+**Bolted, not welded.** Spot-welded nickel strip is standard practice and cheaper to assemble. It also makes the pack disposable: one bad cell and the pack is scrap, or requires destructive disassembly. Bolted terminals with bus bars mean **any single cell can be replaced with hand tools**, which is what makes a twenty-year pack realistic.
 
 This is the ecodesign argument from [Chapter 7](/missing-layer/) applied concretely: the pack should fail like a mechanical part, one replaceable element at a time.
 
@@ -61,11 +61,11 @@ This is the ecodesign argument from [Chapter 7](/missing-layer/) applied concret
 4. To play it safe on our first build, we capped charge current at **1C** instead of assuming that the cell's burst rating applied to charging as well as discharging.
 5. 1C at 60 A means a 60 Ah pack. At 20 Ah per cell, that is 3P.
 
-3P × 15S × 20 Ah is 2.88 kWh. **The energy capacity was a by-product of a current requirement.** Nobody chose 2.88 kWh.
+3P × 15S × 20 Ah is 2.88 kWh, so the energy capacity is a by-product of the current requirement.
 
 ---
 
-## The fix: three segments instead of one pack
+## Planned change: splitting the pack into three segments
 
 We are thinking about splitting the pack into **three independent ~950 Wh segments**, each 15S1P at 48 V, rather than one 3P block.
 

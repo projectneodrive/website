@@ -18,23 +18,23 @@ E-bike controls are the visible end of the closed drive system. They are cheap a
 
 Car suppliers partially solved this decades ago with CAN, but there you are still stuck with NDAs and missing documentation for each module.
 
-Buttons are trivially available. What is missing is **a documented bus that anything can join.**
+Buttons are easy to find, but there is no **documented bus that anything can join.**
 
 ## Why a bus, on a vehicle this small
 
 A bus looks like over-engineering for a handlebar with a few buttons. It pays off once inputs start being added.
 
-Every input added to an analogue harness is another wire the length of the vehicle, another connector, another failure point and another change to the controller. On a bus, an input is a node: it joins, announces itself, and every further change is made in software.
+Every input added to an analogue harness needs a wire the length of the vehicle, a connector and a change to the controller, and adds a failure point. On a bus, an input is a node: it joins, announces itself, and every further change is made in software.
 
-The bus is also what makes the vehicle **measurable**. The logbook-and-GPS validation method described in [Chapter 2](/approach/) needs vehicle data, and a bus means a logger is just another node on the bus.
+The bus is also what makes the vehicle **measurable**. The logbook-and-GPS validation method described in [Chapter 2](/approach/) needs vehicle data, and on a bus a logger is just another node.
 
 ---
 
 ## What happens when the bus fails
 
-The obvious objection to putting controls on a bus is the failure mode: bus down, everything down. On this vehicle that objection does not hold, because **nothing safety-critical is on the bus in the first place.**
+The usual objection to putting controls on a bus is that when the bus fails, everything fails. That does not apply to this vehicle, because **nothing safety-critical is on the bus.**
 
-**Braking and steering are mechanically independent.** Both are mechanical paths from the rider's hands to the wheel, with no electronics anywhere in the load path. The bus can fail completely and the rider retains full braking and full steering authority.
+**Braking and steering are mechanically independent.** Both are mechanical paths from the rider's hands to the wheel, with no electronics anywhere in the load path. The bus can fail completely and the rider keeps full braking and steering.
 
 **Propulsion fails safe on a watchdog.** The motor controller expects a throttle command at a regular interval. If none arrives within roughly one second, it cuts power. This is standard practice on electric vehicles. The vehicle stops accelerating and coasts, and the rider keeps every control they need to bring it to a stop.
 

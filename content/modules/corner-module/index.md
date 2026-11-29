@@ -14,7 +14,7 @@ The corner module is a self-contained unit: a hub motor, a disc brake and a susp
 
 *[Barrier 4](/missing-layer/): not sold as a product at all.*
 
-We could buy every part of this module off the shelf, and did. Suspension forks, disc brakes, and hub motors are all mature bicycle commodities, available in quantity one, with datasheets, from suppliers who will still exist in ten years. Nothing here was hard to source.
+We could buy every part of this module off the shelf, and did. Suspension forks, disc brakes, and hub motors are all mature bicycle commodities, available in quantity one, with datasheets, from suppliers who will still exist in ten years.
 
 What nobody sells is the **assembly**. Car suppliers sell corner modules, but they are still not mainstream, none exist at this scale, and none are designed to be moved between chassis. This module combines parts that are already standard into a unit that is easy to fit to chassis we haven't designed yet.
 

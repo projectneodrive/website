@@ -17,17 +17,17 @@ This module transmits steering by cable instead of a column: a capstan winds a b
 
 *[Barrier 4](/missing-layer/): not sold as a product at all.*
 
-Steering is where the bicycle and car ecosystems both stop being useful.
+Neither the bicycle nor the car ecosystem sells a steering system we can use.
 
-A bicycle steers because the handlebar *is* the fork. There is no interface to buy, because there is no separation to make. A car has a steering column, rack, and linkage, but they are designed around a specific vehicle's packaging and sold to manufacturers building thousands of that vehicle.
+On a bicycle the handlebar is attached directly to the fork, so there is no separate steering interface to buy. A car has a steering column, rack, and linkage, but they are designed around a specific vehicle's packaging and sold to manufacturers building thousands of that vehicle.
 
-Neither gives you what an intermediate vehicle actually needs: a way to put the driver's hands somewhere ergonomically sensible while the wheels are somewhere structurally sensible, **without redesigning both every time.**
+An intermediate vehicle needs a way to put the driver's hands somewhere ergonomically sensible while the wheels are somewhere structurally sensible, **without redesigning both every time.**
 
 ---
 
 ## Why cable, and not electric
 
-We want to be clear about this, because "steer-by-wire" normally means electric actuation, and electric steer-by-wire would most likely be a bad decision for this project.
+"Steer-by-wire" normally means electric actuation, which would most likely be a bad decision for this project.
 
 Electric steering brings a safety-critical control loop, redundancy requirements, a failure mode where loss of power means loss of steering, a future certification burden, and repairs that no bike shop can do. Every one of those contradicts [Making It Viable](/economic/).
 
@@ -35,7 +35,7 @@ A capstan and a brake cable bring none of them. The load path is mechanical and 
 
 It is the low-tech answer. This is what [Chapter 6](/economic/) means by *appropriate technology*.
 
-It also pays off elsewhere in the vehicle. Because steering and braking are entirely mechanical, the [CAN bus](/modules/commodo-can/) carries no safety-critical function, and a total electrical failure leaves the rider with full control authority. Because the last line of control is mechanical, we can experiment freely with the rest of the electronics.
+It also helps the rest of the vehicle. Because steering and braking are entirely mechanical, the [CAN bus](/modules/commodo-can/) carries no safety-critical function, a total electrical failure leaves the rider in full control, and we can experiment freely with the electronics.
 
 ---
 
@@ -45,7 +45,7 @@ We are still working on it, so there is not much to write here yet.
 
 ---
 
-## What this unlocks
+## What this makes possible
 
 Combined with the [corner module](/modules/corner-module/), this is what makes the drive assembly **chassis-agnostic**. The corner unit brings its own suspension, braking, and propulsion; the capstan brings its own steering path. Between them, a chassis stops having to solve any of the hard mechanical problems and becomes purely a question of ergonomics, enclosure, and structure.
 

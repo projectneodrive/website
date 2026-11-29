@@ -8,7 +8,7 @@ url: "/modules/foc-firmware/"
 
 We are writing firmware for cheap field-oriented control boards, tuned for e-bike hub motors, so that a kW-class drive can be commanded and instrumented.
 
-Of everything in this project, **this is the contribution we expect to outlast the rest.**
+We expect this to be the project's longest-lasting contribution.
 
 ---
 
@@ -16,7 +16,7 @@ Of everything in this project, **this is the contribution we expect to outlast t
 
 *[Barriers 2 and 3](/missing-layer/): sold but not usable as delivered, too expensive, or sold only as a closed system.*
 
-The commercial path is a bundle: motor, battery, display, and throttle, matched by the vendor and speaking a closed protocol. Inside the bundle everything works. Outside it, communication between components is undocumented, there is no supported way to add a function the vendor did not anticipate, and integrating anything custom means an OEM agreement and volume commitments. For a project whose method is *change one variable and measure what happens*, that's a dealbreaker.
+The commercial path is a bundle: motor, battery, display, and throttle, matched by the vendor and speaking a closed protocol. Everything works as long as you stay inside the bundle, but communication between components is undocumented, there is no supported way to add a function the vendor did not anticipate, and integrating anything custom means an OEM agreement and volume commitments. For a project whose method is *change one variable and measure what happens*, that's a dealbreaker.
 
 The cheap FOC boards, meanwhile, are sold into adjacent markets with thin documentation and firmware that does not anticipate an e-bike hub motor: high pole count, high inductance, low Kv, hall-sensored, and operated at low electrical frequency under high load. Turning one into a working drive takes weeks of work, and we are willing to do it once so that everybody else can benefit.
 
@@ -26,7 +26,7 @@ The cheap FOC boards, meanwhile, are sold into adjacent markets with thin docume
 
 Unlike a mechanical part, firmware costs nothing to replicate. One team writes it once, and every team afterwards gets it for the price of a download.
 
-It also attacks the obsolescence mechanism described in [Chapter 7](/missing-layer/): a vehicle whose drive electronics are open cannot be killed by a vendor discontinuing a display.
+It also addresses the obsolescence problem described in [Chapter 7](/missing-layer/): a vehicle with open drive electronics keeps working when a vendor discontinues a display.
 
 ---
 
@@ -34,7 +34,7 @@ It also attacks the obsolescence mechanism described in [Chapter 7](/missing-lay
 
 [VESC](https://vesc-project.com/) already did this for electric skateboards and light EVs, and remains the reference for what open motor control should look like.
 
-What we want to show is that the cheapest available hardware is enough for this application, and that only the software was ever missing.
+We want to show that the cheapest available hardware is enough for this application once the software exists.
 
 ---
 

@@ -11,7 +11,7 @@ url: "/research/"
 
 ## Tools
 
-We wrote this software because no off-the-shelf tool answers the questions this kind of vehicle raises. Unlike the vehicles, the tools are useful to other teams **immediately**.
+We wrote this software because no off-the-shelf tool answers the questions this kind of vehicle raises. Other teams can already use them.
 
 ### {{< icon "wind" >}} [Aerodynamic Shape Optimiser](/research/aero-optimizer/)
 Given an STL of the volume that must fit inside, search for the enclosure shape that minimises drag area. [Chapter 5](/physics/) argues that frontal area and shape dominate energy use above 20–30 km/h, and this tool is how we act on that. It is still in development and open to contributions.
@@ -20,7 +20,7 @@ Given an STL of the volume that must fit inside, search for the enclosure shape 
 Route planning in the style of Google Maps, but taking the specifics of your vehicle into account. Still in early development.
 
 ### {{< icon "bar-chart-2" >}} [Modal Shift Simulation](/research/modal-shift-sim/)
-Estimating how many car trips an intermediate vehicle could actually absorb, and what that means in emissions. Turns the claims in [Chapter 1](/problem/) into numbers we can defend.
+This simulation estimates how many car trips an intermediate vehicle could absorb and what that means in emissions, which puts numbers on the claims in [Chapter 1](/problem/).
 
 ---
 
@@ -28,9 +28,9 @@ Estimating how many car trips an intermediate vehicle could actually absorb, and
 
 *Nothing published yet.*
 
-This is also the most important gap in the project. [Our approach](/approach/) argues that what this field lacks most is **real usage data from people outside the project**: trip logbooks, GPS traces, and measured substitution rates over weeks and months of daily use.
+This is the main gap in the project. [Our approach](/approach/) argues that what this field lacks most is **real usage data from people outside the project**: trip logbooks, GPS traces, and measured substitution rates over weeks and months of daily use.
 
-Producing that data is the point of the whole exercise. When it exists, it will be published here in a form other people can re-analyse. We may also include results from other groups when time allows.
+Producing that data is the project's main goal. When it exists, it will be published here in a form other people can re-analyse. We may also include results from other groups when time allows.
 
 ---
 
