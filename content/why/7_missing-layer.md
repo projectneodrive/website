@@ -109,6 +109,6 @@ The parts catalogue for this category does exist, but it is mostly **closed**, p
 
 ---
 
-*[← Chapter 6: Making It Viable](/economic/) · [All chapters](/why/) · [Build With Us →](/join/)*
+*[← Chapter 6: Making It Viable](/economic/) · [All chapters](/why/) · [Chapter 8: The law of men →](/law/)*
 
 {{< social >}}

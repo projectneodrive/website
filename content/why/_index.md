@@ -4,7 +4,7 @@ weight: 5
 url: "/why/"
 ---
 
-These seven chapters set out the reasoning behind the project, which came before any of the vehicles or modules.
+These eight chapters set out the reasoning behind the project, which came before any of the vehicles or modules.
 
 They build on each other in order, but each one can also be read on its own.
 
@@ -31,9 +31,12 @@ The economic conditions under which this could work, and the cost threshold that
 ### {{< icon "puzzle" >}} [Chapter 7: The Missing Layer](/missing-layer/)
 The four barriers that stop a small team buying the parts this vehicle needs, and what we do about them.
 
+### {{< icon "gavel" >}} [Chapter 8: The law of men](/law/)
+The Swiss vehicle categories a véli can fall into, and what each one allows and requires.
+
 ---
 
-Chapters 1 to 5 establish what the vehicle must be. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building its parts first.
+Chapters 1 to 5 establish what the vehicle must be. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building its parts first. Chapter 8 summarises the legal categories it has to fit in.
 
 What came out of that reasoning is in [Vehicles](/vehicles/), [Modules](/modules/), and [Research](/research/).
 

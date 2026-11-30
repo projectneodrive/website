@@ -52,6 +52,9 @@ The economic conditions under which this could work, and the threshold that disq
 ### {{< icon "puzzle" >}} [Chapter 7: The Missing Layer](/missing-layer/)
 The barriers that prevent a small team from just buying the parts, and what we do about them.
 
+### {{< icon "gavel" >}} [Chapter 8: The law of men](/law/)
+The Swiss vehicle categories a véli can fall into, and what each one allows and requires.
+
 ---
 
 ## Build with us
