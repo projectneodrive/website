@@ -1,7 +1,8 @@
 ---
-title: "Steer-by-Wire"
+title: "Steer by Cable"
 weight: 50
-url: "/modules/steer-by-wire/"
+url: "/modules/steer-by-cable/"
+aliases: ["/modules/steer-by-wire/"]
 ---
 
 **Status:** in development
@@ -9,7 +10,7 @@ url: "/modules/steer-by-wire/"
 
 This module transmits steering by cable instead of a column: a capstan winds a brake line, so the steering input can sit anywhere on the chassis relative to the wheels.
 
-**"By wire" here is literal.** This is a mechanical cable system, not an electric one.
+The system is mechanical and has no electric actuation.
 
 ---
 
@@ -27,7 +28,7 @@ An intermediate vehicle needs a way to put the driver's hands somewhere ergonomi
 
 ## Why cable, and not electric
 
-"Steer-by-wire" normally means electric actuation, which would most likely be a bad decision for this project.
+Car makers that separate the steering wheel from the wheels use electric actuation ("steer-by-wire"), which would most likely be a bad decision for this project.
 
 Electric steering brings a safety-critical control loop, redundancy requirements, a failure mode where loss of power means loss of steering, a future certification burden, and repairs that no bike shop can do. Every one of those contradicts [Making It Viable](/economic/).
 

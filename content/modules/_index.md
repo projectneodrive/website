@@ -15,7 +15,7 @@ Each module is documented so that someone else can build it without talking to u
 ### {{< icon "disc" >}} [Corner Module](/modules/corner-module/)
 Hub motor, disc brake, and suspension fork as a single self-contained corner unit. Lets us change vehicle topology without redesigning the drivetrain.
 
-### {{< icon "navigation" >}} [Steer-by-Wire](/modules/steer-by-wire/)
+### {{< icon "navigation" >}} [Steer by Cable](/modules/steer-by-cable/)
 Capstan-and-cable steering with a mechanical brake line, decoupling the steering column from the chassis so the corner module drops into almost any frame.
 
 ### {{< icon "cpu" >}} [Open FOC Firmware](/modules/foc-firmware/)
