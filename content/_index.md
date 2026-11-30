@@ -22,10 +22,10 @@ We publish three kinds of work: complete vehicles, the modules they are made of,
 These are our complete prototypes. Each one is a research instrument built to answer specific questions.
 
 ### {{< icon "settings" >}} [Modules](/modules/)
-These are the drive, control and energy subsystems we built ourselves, because buying them was not doable due to minimum order quantities or closed systems or lack of decent documentation. We document them with the hope that next team doesn't have to repeat the exercise, and we design them to be as generic as possible so we can reuse them across our experiments instead of "reinventing the wheel" everytime (pun intended).
+These are the drive, control and energy subsystems we built ourselves, because buying them was not doable due to minimum order quantities, closed systems or lack of decent documentation. We document them with the hope that the next team doesn't have to repeat the exercise, and we design them to be as generic as possible so we can reuse them across our experiments instead of "reinventing the wheel" every time (pun intended).
 
 ### {{< icon "terminal" >}} [Research](/research/)
-Part of our research is technical: software that finds the lowest-drag enclosure shape, and a router for vehicles that are neither bikes nor cars. The other part looks at the system around the vehicle: how many car trips a véli could realistically replace and what that would mean for emissions, and, once outside riders use our vehicles, how their travel habits actually change. This work builds on the sociology and economics set out in the [Why](/why/) chapters, from Kaufmann's motility framework to the cost of a household's second car. The data we collect will be published here as well.
+Part of our research is technical: software that finds the lowest-drag enclosure shape, and a router for vehicles that are neither bikes nor cars. The other part looks at the system around the vehicle: how many car trips a véli could realistically replace and what that would mean for emissions and the other negative externalities, and, once outside riders use our vehicles, how their travel habits change. This work builds on the sociology and economics set out in the [Why](/why/) chapters, from Kaufmann's motility framework to the cost of a household's second car. The data we collect will be published here as well.
 
 ---
 
@@ -47,10 +47,10 @@ The climate, material and land limits a vehicle has to respect, and why electrif
 How mass, speed, aerodynamics and battery size set a vehicle's energy use and its danger to others.
 
 ### {{< icon "trending-up" >}} [Chapter 6: Making It Viable](/economic/)
-The economic conditions under which this could work, and the threshold that disqualifies it.
+The economic conditions under which this could work.
 
 ### {{< icon "puzzle" >}} [Chapter 7: The Missing Layer](/missing-layer/)
-The barriers that prevent a small team from just buying the parts, and what we do about them.
+The barriers that prevent a small team from just buying the parts / vehicle.
 
 ### {{< icon "gavel" >}} [Chapter 8: The law of men](/law/)
 The Swiss vehicle categories a véli can fall into, and what each one allows and requires.

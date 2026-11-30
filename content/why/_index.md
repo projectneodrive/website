@@ -4,9 +4,9 @@ weight: 5
 url: "/why/"
 ---
 
-These eight chapters set out the reasoning behind the project, which came before any of the vehicles or modules.
+These eight chapters set out the reasoning behind the project.
 
-They build on each other in order, but each one can also be read on its own.
+They are intended to be read in order but each should still make sense on its own.
 
 ---
 
@@ -14,7 +14,7 @@ They build on each other in order, but each one can also be read on its own.
 Why cars are inefficient, polluting, and overkill for most trips.
 
 ### {{< icon "compass" >}} [Chapter 2: Our Approach](/approach/)
-Why we build a series of light intermediate vehicles and test them with real users, instead of designing one ideal vehicle.
+Why we build a series of light intermediate vehicles and test them with real users instead of just buying them / focusing on one architecture.
 
 ### {{< icon "users" >}} [Chapter 3: Designing for Humans](/humans/)
 The needs, many of them hard to measure, that decide whether people actually use a mode of transport.
@@ -29,15 +29,13 @@ How mass, speed, aerodynamics and battery size set a vehicle's energy use and it
 The economic conditions under which this could work, and the cost threshold that disqualifies it.
 
 ### {{< icon "puzzle" >}} [Chapter 7: The Missing Layer](/missing-layer/)
-The four barriers that stop a small team buying the parts this vehicle needs, and what we do about them.
+The barriers that stop a small team from buying the vehicles or the parts, and what we do about it.
 
 ### {{< icon "gavel" >}} [Chapter 8: The law of men](/law/)
 The Swiss vehicle categories a véli can fall into, and what each one allows and requires.
 
 ---
 
-Chapters 1 to 5 establish what the vehicle must be. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building its parts first. Chapter 8 summarises the legal categories it has to fit in.
-
-What came out of that reasoning is in [Vehicles](/vehicles/), [Modules](/modules/), and [Research](/research/).
+Chapters 1 to 5 try to define the envelope within which the vehicle can exist. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building some of its parts first. Chapter 8 summarises the legal categories it has to fit in.
 
 {{< social >}}

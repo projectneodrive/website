@@ -6,21 +6,17 @@ url: "/vehicles/SUV1/"
 
 **Status:** built between March and June 2026 · barely rolling · superseded
 
-SUV1 is a four-wheeled, metre-wide vehicle on a foam-cored glass fibre composite frame, with two 20-inch hub motors, a self-built LFP pack, and no mechanical link between the pedals and the road. It was the first thing this project made that could be sat in and moved.
+SUV1 is a four-wheeled, metre-wide vehicle on a foam-cored glass fibre composite frame, with two 20-inch hub motors, a self-built LFP pack, and no mechanical link between the pedals and the road. Like crêpes, the first one usually fails, but that's part of the process.
 
-It did not work well. It worked well enough to teach us what building a vehicle involves and to test our submodules, which was the point.
+It did not work well, but it worked just enough to teach us what building a vehicle involves and to test our submodules.
 
-{{< figure src="/vehicles/SUV1/img/vehicleReady.jpeg" alt="SUV1 complete, with a rider seated at the handlebar in the workshop" caption="SUV1 finished, in June 2026. Composite plate, four eggshells over the wheels, wooden seat box, pedal assembly in the plywood box ahead of the seat, and a wiring loom still in the open." class="center" >}}
+{{< figure src="/vehicles/SUV1/img/vehicleReady.jpeg" alt="SUV1 complete, with a rider seated in the workshop" caption="SUV1 finished, in June 2026. Composite plate, four eggshells over the wheels, wooden seat box, pedal assembly in the plywood box ahead of the seat, and a wiring loom still in the open." class="center" >}}
 
 ---
 
 ## The question it was built to answer
 
-We wanted to know whether a skateboard composite structure at this scale could carry a rider and a drivetrain at an acceptable mass.
-
-The answer is **no, not as built.** The target was 80 kg empty. It came out around 120 kg, and the structure alone (plate plus wheel-attachment shells) accounts for roughly 57 kg of that, about half the vehicle.
-
-A second question turned out to be more useful in hindsight: **what does a team need before it can build a vehicle at all?** The answer turned out to be most of the [modules](/modules/), which did not exist yet.
+We wanted to know: **what does a team need before it can build a vehicle at all?** The answer turned out to be most of the [modules](/modules/), which did not exist before.
 
 ---
 
@@ -30,11 +26,11 @@ The vehicle was designed against these requirements, which still apply to the ne
 
 | | |
 |---|---|
-| Gross mass supported | 270 kg (vehicle + occupants + cargo) |
+| Gross mass supported | 250 kg (vehicle + occupants + cargo) |
 | Empty mass | 80 kg maximum |
 | Width | 1 m maximum |
 | Structure | Carry the powertrain, survive braking and low-speed manoeuvring loads |
-| Occupants | 5th to 95th percentile, 10° seat angle for the driver to get out |
+| Occupants | 5th to 95th percentile |
 | Weather | Offer protection from it |
 | Homologation | None required |
 
@@ -44,13 +40,11 @@ The width and mass limits are what keep the vehicle inside the Swiss light-elect
 
 ## Why composite
 
-Honestly, it is composite because the vehicle was built through a composites course (CIVIL-464), and the coursework required a composite structure.
+It is composite because the vehicle was built through a composites course (CIVIL-464), and the coursework required a composite structure.
 
-That is worth stating plainly rather than reverse-engineering a design rationale. It was a real constraint that produced real learning, and it is not the constraint we would choose. [Making It Viable](/economic/) argues for commodity materials and capital-light production, and a hand-laid foam-and-glass structure is neither cheap to reproduce nor easy to repair at the roadside. A production vehicle would not be built this way.
+The constraint taught us a lot, but we would not choose it again. [Making It Viable](/economic/) argues for commodity materials and capital-light production, and a hand-laid foam-and-glass structure is neither cheap to reproduce nor easy to repair at the roadside. A production vehicle would not be built this way.
 
-The material also came from the constraint: the fibre, foam and resin were **leftovers from earlier lab projects**, donated rather than bought. That made the build possible and made its provenance unrecoverable — see [what we cannot tell you](#what-we-cannot-tell-you) below.
-
-<!-- TODO: what would we choose instead ? wood ? welded tube ? something else ? -->
+The material also came from the constraint: the fibre, foam and resin were **leftovers from earlier lab projects**. That made the build possible, but we can no longer trace where the materials came from (see [what we cannot tell you](#what-we-cannot-tell-you) below).
 
 ---
 
@@ -64,14 +58,14 @@ The material also came from the constraint: the fibre, foam and resin were **lef
 | Plate core | PUR foam, 100 kg/m³ (E_c 60 MPa, ultimate shear 0.3 MPa) |
 | Plate skins | UD glass fibre, 1200 g/m², 1 mm ply (E₁ 35 GPa, UTS 879 MPa along the fibre) |
 | Plate process | Vacuum resin infusion, room-temperature cure |
-| Plate size | 300 × 100 cm as built |
+| Plate size | 300 × 100 cm|
 | Eggshells | 3D-printed PETG core at 5% infill, wet-layup glass skins, steel fork hardpoint, oven post-cure |
 | Joints | Epoxy bond, thixotroped epoxy fill, ±45° glass bands over-laminated at the junctions |
 | Body / seating | 19 mm wood battery-and-seat box, salvaged car seat rails |
 | Wheels | 4 × 20 inch, two driven |
 | Motors | 2 × FH212 hub motor, 250 W nominal each |
 | Battery | 15S3P LFP, EVE 20 Ah cells — 48 V, 60 Ah, 2.88 kWh, in an off-the-shelf tool box |
-| Controllers | Generic off-the-shelf motor drivers |
+| Controllers | Generic off-the-shelf ebike motor drivers |
 | Pedals | DIY pedal generator with a bought pedal gearbox, resulting in no chain and no mechanical path to the wheel |
 | Brakes | Mechanical bicycle disc brakes, four corners, cable-operated |
 | Steering | Mechanical, cardan based, ~9 kg including handlebar |
@@ -102,13 +96,13 @@ Shares are against the as-built ~120 kg. The plate alone is **34% of the mass th
 
 ## What we learned
 
-**Mass is not distributed where a car-shaped intuition puts it.** The battery and motors together are 32 kg, only about a quarter of the vehicle. The structure is 57 kg. On a vehicle this small, the *frame and its brackets* are the mass problem, not the powertrain.
+**Most of the mass is in the structure.** The battery and motors together are 32 kg, only about a quarter of the vehicle. The structure is 57 kg. On a vehicle this small, the *frame and its brackets* weigh more than the powertrain.
 
-**The eggshells cost more than they look like they should.** They do three jobs at once: structural node, fork mount, mudguard and at 7.4 kg each, with a kilogram of steel hardpoint inside, four of them outweigh the plate they attach to. Combining functions into one part felt efficient, but the implementation needs refinement.
+**The eggshells weigh more than they look like they should.** They do three jobs at once: structural node, fork mount and mudguard. At 7.4 kg each, with a kilogram of steel hardpoint inside, four of them outweigh the plate they attach to. Combining functions into one part felt efficient, but the implementation needs refinement.
 
-**Resin fraction dominated the plate CO2 impact.** 9 kg of fibre, 9 kg of foam, and 9 kg of resin. A third of the primary structure is matrix, which is the signature of infusing a large flat part with drilled flow holes. Some weight and material reduction is easy here.
+**Resin fraction dominated the plate CO2 impact.** 9 kg of fibre, 9 kg of foam, and 9 kg of resin. A third of the primary structure is matrix, which is typical of infusing a large flat part with drilled flow holes. Some weight and material reduction is easy here.
 
-**"Barely rolling" is a systems statement, not a structural one.** The chassis is much sturdier than it needs to be. What stopped it from being a usable vehicle was the steering, the missing enclosure, the ergonomics and the lighting. The steering problem came from poor engineering that introduced a massive amount of backlash, which made the vehicle hard to control.
+**"Barely rolling" is a statement about the system as a whole.** The chassis is much sturdier than it needs to be. What stopped it from being a usable vehicle was the steering, the missing enclosure, the ergonomics aspect and the lighting. The steering problem came from poor engineering that introduced a massive amount of backlash, which made the vehicle hard to control.
 
 ---
 
@@ -118,7 +112,7 @@ We wanted a life-cycle assessment of our own vehicle, but it would not mean much
 
 - **Motors:** FH212 hub motors, bought second-hand-channel in Neuchâtel, brought to Lausanne by train. Supplied from Canada (Grin), most likely manufactured in China (9 Continent). How they travelled China → Canada → Neuchâtel is unknown.
 - **Cells:** EVE LFP, made most likely in China, shipped to the Netherlands, posted to Switzerland.
-- **Composite materials:** lab leftovers from earlier projects. Supplier, batch, and transport unknown. They were not bought for this vehicle, which is good for its footprint and fatal for its accounting.
+- **Composite materials:** lab leftovers from earlier projects. Supplier, batch, and transport unknown. They were not bought for this vehicle, which reduces its footprint but makes the accounting impossible.
 - **Enclosure:** a tool box from Hornbach Valais, origin unknown, carried back to Lausanne by some mix of train and car.
 - **The rest:** forks, brake calipers, brake levers, motor drivers, charger, motor cables and the pedal generator were bought on AliExpress and appear to ship from China.
 
@@ -126,11 +120,9 @@ We wanted a life-cycle assessment of our own vehicle, but it would not mean much
 
 ## What it produced
 
-The most lasting result of SUV1 was the realisation that a chassis is the *easy* part, and that the project was blocked on components nobody sells.
+The most lasting result of SUV1 was the realisation that a chassis is not the hardest part. This is the origin of [Chapter 7](/missing-layer/) and of most of the [modules](/modules/): the [corner module](/modules/corner-module/) exists so the next chassis does not have to solve suspension and drive again; [steer by cable](/modules/steer-by-cable/) exists so it does not have to solve steering geometry either. The principles behind the [battery pack](/modules/battery/) turned out to be sound, but the pack is too heavy to be convenient for the trials. The generic motor drivers it rolled on are what [open FOC firmware](/modules/foc-firmware/) exists to replace: they turned the motors forward and that's about it. They were not designed for this use, and although they work, they lack finish (and reverse).
 
-That is the origin of [Chapter 7](/missing-layer/) and of most of the [modules](/modules/): the [corner module](/modules/corner-module/) exists so the next chassis does not have to solve suspension and drive again; [steer by cable](/modules/steer-by-cable/) exists so it does not have to solve steering geometry either. The principles behind the [battery pack](/modules/battery/) turned out to be sound, but the pack is too heavy to be convenient for the trials. The generic motor drivers it rolled on are what [open FOC firmware](/modules/foc-firmware/) exists to replace: they turned the motors forward and that's about it. They were not designed for this use, and although they work, they lack finish.
-
-SUV1 is a poor vehicle, but it did what a research instrument should: it told us what to build next, and it made the case for building modules before vehicles.
+SUV1 is a poor vehicle, but it showed us what to build next: the modules, before another vehicle.
 
 ---
 
@@ -139,7 +131,6 @@ SUV1 is a poor vehicle, but it did what a research instrument should: it told us
 - Should the vehicle tilt in corners, and what does that do to a flat-plate chassis?
 - Can a body that actually protects from weather be added without spending the mass budget twice?
 - What passive safety, if any, belongs in the next iteration?
-- How much pedalling does regulatory compliance actually require, and how much can a rider stand?
 
 **Interested in any of these? [Come talk to us.](/join/)**
 
@@ -149,7 +140,7 @@ SUV1 is a poor vehicle, but it did what a research instrument should: it told us
 
 {{< figure src="/vehicles/SUV1/img/3DprintedEggshell.jpeg" alt="Two 3D-printed PETG eggshell cores on a bench, printed in segments and bonded together, one cut open" caption="Eggshell cores, printed in PETG at 5% infill in segments and bonded together, before any glass went on. The bolt circle at the base is the interface to the plate; the crown takes the steel fork hardpoint." class="center" >}}
 
-{{< figure src="/vehicles/SUV1/img/eggshellVaccuumbagging.jpg" alt="Two eggshells under yellow vacuum bagging film, curing on the workshop floor" caption="Wet-laid glass skins curing under vacuum, one eggshell at a time. Each shell was bagged that way." class="center" >}}
+{{< figure src="/vehicles/SUV1/img/eggshellVaccuumbagging.jpg" alt="Two eggshells under vacuum bagging film, curing on the workshop floor" caption="Wet-laid glass skins curing under vacuum, one eggshell at a time." class="center" >}}
 
 {{< figure src="/vehicles/SUV1/img/glueingEggshellAndSkateboard.jpg" alt="The composite plate with eggshells bonded into its cutouts, held by lead weights and clamps, green epoxy fillets at the joints" caption="Bonding the eggshells into the plate: thixotroped epoxy fillets, lead weights and clamps for pressure, then ±45° glass bands over-laminated across each junction." class="center" >}}
 

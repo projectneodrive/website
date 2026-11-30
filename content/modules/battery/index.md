@@ -12,13 +12,13 @@ The pack is 15S3P LiFePO4, 2.88 kWh, assembled from bare cells with bolted bus b
 
 ## Why not just buy it?
 
-*[Barrier 3](/missing-layer/): sold only as a closed system.*
+*[Barrier 3](/missing-layer/): sold mostly as a closed system.*
 
 E-bike batteries are easy to buy but hard to build a custom vehicle around. They are sold as part of a matched drive system, with a proprietary case, mount and communication protocol, and a controller you cannot modify either. Capacity, voltage, and chemistry are whatever the vendor decided.
 
-We could have bought one. It would have meant either accepting a closed system or paying for a much more expensive one with the features we needed. We are students, so our hours are free :) It also taught us how to build a battery, which is nice in itself.
+We could have bought one. It would have meant either accepting a closed system (that is more often than note hard to repair) or paying for a much more expensive one with the features we needed. We are students, so our hours are free :) It also taught us how to build a battery, which is nice in itself.
 
-Building it ourselves also let us choose the chemistry.
+Building it ourselves also let us choose the chemistry which is nice because we can thus avoid cobalt.
 
 ---
 

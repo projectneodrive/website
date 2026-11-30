@@ -8,13 +8,13 @@ url: "/law/"
 
 We describe the Swiss rules, because that is where we build and test. The main source is the ordinance on technical requirements for road vehicles ([OETV, RS 741.41](https://www.fedlex.admin.ch/eli/cc/1995/4425_4425_4425/fr), version of 1 October 2026), completed by the [moped fact sheet](https://www.ocn.ch/sites/default/files/2025-07/Prescriptions_relatives_admission_utilisation_cyclomoteurs_20250701.pdf) of the Neuchâtel vehicle office (OCN).
 
-We are engineers reading legal texts, so this page is a working reading. Every point we have not yet verified in the legal text is marked **(to confirm)**.
+We are engineers reading legal texts, so this page is a working reading. Every point not yet verified by a legal team is marked **(to confirm)**.
 
 ---
 
 ## What the law gives each kind of vehicle
 
-Three practical advantages matter to a daily user:
+Three practical advantages that matter to a daily user emerge from the law:
 
 - riding without a number plate, vehicle insurance or driving licence
 - parking easily, in bicycle or motorcycle spaces
@@ -38,7 +38,7 @@ No category offers all three. Each step up in speed costs a plate, insurance and
 | Width | 1.00 m | 1.00 m | 1.00 m | 1.00 m | EU rules |
 | Technical rules | moped rules (art. 175 to 181b) | moped rules (art. 175 to 181b) | moped rules (art. 175 to 179b) | motorcycle rules and EU 168/2013 | motor-vehicle rules and EU 168/2013 |
 
-The power limit is the maximum 30-minute power (art. 46 al. 2 let. b). We read this as allowing short peaks above the limit **(to confirm)**.
+The power limit is the maximum 30-minute power (art. 46 al. 2 let. b). In practice, this allows short peaks above the limit **(to confirm)**.
 
 Since 1 July 2025, a seated light moped may be driven by its motor alone up to 25 km/h, without pedalling.
 
@@ -101,11 +101,11 @@ Regenerative braking is allowed as long as one brake is a friction brake.
 
 ## What this means for our modules
 
-**[Pedal-by-wire](/modules/pedal-by-wire/).** The federal roads office (FEDRO) confirmed to us in writing in October 2026 that a pedal generator is acceptable on a light moped, on one condition: no propulsion above 25 km/h. Because the rider's effort goes through the motor, it is cut off too. On a chain e-bike the rider can push past 25 km/h, and on our vehicle only a descent can. The generator may keep charging the battery above 25 km/h, which we were told verbally.
+**[Pedal-by-wire](/modules/pedal-by-wire/).** The federal roads office (FEDRO) confirmed to us in writing in October 2026 that a pedal generator is acceptable on a light moped, on one condition: no propulsion above 25 km/h. Because the rider's effort goes through the motor, it is cut off too. On a chain e-bike the rider can push past 25 km/h, and on our vehicle only a descent can. The generator may keep charging the battery above 25 km/h, which we were told by email.
 
 **[Steer by cable](/modules/steer-by-cable/).** We found no specific rule for the steering of a moped beyond article 178 al. 1, which asks for a frame, steering, fork and wheels that are "sufficiently strong" **(to confirm)**.
 
-**[Corner module](/modules/corner-module/).** Bicycle forks, rims, tyres and disc brakes are acceptable in step 1. The parking brake on a 12% slope requires a mechanical lock, so a hill-hold function in the motor firmware does not satisfy it.
+**[Corner module](/modules/corner-module/).** Bicycle forks, rims, tyres and disc brakes are acceptable in step 1. The parking brake on a 12% slope requires a mechanical lock.
 
 **Enclosure.** A closed body brings turn indicators and side reflectors, and it counts in the 1.00 m of width.
 
@@ -140,15 +140,13 @@ The EU regulation also excludes from the moped class any vehicle whose seat refe
 
 These are the points we have not yet settled with EPFL legal services or FEDRO:
 
-1. Whether two wheels at most 460 mm apart, each on an independent tilting arm, count as twin wheels under article 16.
-2. Whether the power limit is the 30-minute power, with short peaks allowed above it.
+1. Whether two wheels at most 460 mm apart, each on an independent tilting arm, count as twin wheels under article 16. (They should, as that is what the MP3 scooter does.)
+2. Whether the power limit is the 30-minute power, with short peaks allowed above it. (Many products on the market already work this way.)
 3. Whether cable steering is acceptable under article 178 al. 1.
 4. Whether a Swiss single-vehicle approval is possible for a research prototype in step 2.
 5. Whether the EU exclusion at a 540 mm seat reference point applies in Switzerland.
 6. Insurance and parking rules for each category, and the licence and helmet rules for step 2.
 7. Bike-lane access and approval for the heavy moped, which allows 2 kW and 450 kg at the same 25 km/h.
-
-We will update this page as the answers arrive.
 
 ---
 
