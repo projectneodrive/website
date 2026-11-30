@@ -4,18 +4,15 @@ weight: 60
 url: "/economic/"
 ---
 
-Building a sustainable mobility system is not primarily a question of physics or engineering.  
-It is a question of **incentives, lock-in, capital allocation, and coordination**.
+Whether a sustainable mobility system gets built depends mostly on **incentives, lock-in, capital allocation and coordination**.
 
-Markets, capitalism, and funding mechanisms impose hard constraints. 
-Ignoring them does not make them disappear. This page is an attempt to design *within* them.
+Markets, capitalism and funding mechanisms impose hard constraints, and ignoring them does not make them go away, so this chapter tries to design *within* them.
 
 ---
 
-## I - Markets are Merciless
+## I - What markets optimise for
 
-Markets do not optimize for justice, sustainability, or long-term collective outcomes but only for Pareto efficiency. 
-They optimize only under strict assumptions:
+At best, markets optimise for Pareto efficiency, which says nothing about justice, sustainability or long-term collective outcomes, and they only do so under strict assumptions:
 
 - competition is fair  
 - information is available  
@@ -23,77 +20,65 @@ They optimize only under strict assumptions:
 - feedback is fast  
 
 Mobility violates **all** of these.
-And even if it did not and was Pareto-efficient, the outcome can still be absurd. 
-([A system where a few thousand people own more wealth than billions of others is Pareto-efficient too.](https://wir2026.wid.world/insight/global-economic-inequity/))
+And even in a market that met them, a Pareto-efficient outcome can still be absurd
+([a system where a few thousand people own more wealth than billions of others is Pareto-efficient too](https://wir2026.wid.world/insight/global-economic-inequity/)).
 
-Thus, the result is not efficiency, but **path dependence**: once a system is built, the cheapest move is to keep using it, even if it is globally worse.
+What we get in practice is **path dependence**: once a system is built, the cheapest move is to keep using it, even if it is worse overall.
 
-Cars dominate not because they are optimal, but because:
+Cars dominate for reasons that have little to do with being the best option:
 - infrastructure is already paid for  
 - regulations are written around them  
 - habits and skills are formed around them  
 - alternatives must compete against sunk costs  
 
-
 ---
 
-## II - Moloch
+## II - Moloch traps
 
-Unchecked competition often produces what [Scott Alexander describes as **Moloch traps**](https://www.slatestarcodexabridged.com/Meditations-On-Moloch):  
-situations where individually rational choices lead to collectively worse outcomes.
+Unchecked competition often produces what [Scott Alexander describes as **Moloch traps**](https://www.slatestarcodexabridged.com/Meditations-On-Moloch): situations where choices that are rational for each individual lead to a worse outcome for everyone.
 
 Classic examples include:
 - arms races  
 - overfishing  
-- race-to-the-bottom labor practices  
+- race-to-the-bottom labour practices  
 
-Mobility is no different.
+Mobility works the same way:
 
-- Individuals choose cars because infrastructure and safety reward them  
-- Cities design for cars because voters already drive  
-- Companies build cars because that’s where demand and capital already are.
+- individuals choose cars because infrastructure and safety reward them  
+- cities design for cars because voters already drive  
+- companies build cars because that’s where demand and capital already are
+- cities sprawl because travelling further is cheaper than the higher rent of living closer
 
-No one is irrational.  
-The equilibrium is still destructive.
-
-From a “god’s-eye view,” cooperation would clearly dominate.  
-From inside the system, unilateral deviation is punished.
-
-Don't blame the players, blame the game...
+Every one of these choices makes sense on its own, and together they lock in a destructive equilibrium. Seen from above, everyone would be better off cooperating, but from inside the system, anyone who changes course alone is penalised.
 
 ---
 
-## III - The Véli Paradox: Too Late, Too Early
+## III - Why most véli projects stall
 
-The emergence of *véli* (véhicules intermédiaires légers) or LEVs across Europe is not accidental.  
-They respond to a real discomfort: cars are oversized for daily life, yet alternatives feel incomplete.
+*Véli* (véhicules intermédiaires légers), or LEVs, are appearing across Europe for a reason : cars are oversized for daily life, yet the alternatives feel incomplete.
 
-And yet, most of these projects stall.
+Most of these projects still stall, because they sit between two systems that already work:
 
-Why?
+- **Bicycles**, which are cheap, regulated, repairable and culturally accepted.
+- **Cars**, which handle edge cases at massive scale.
 
-Because they sit between two systems that already work:
-
-- **Bicycles**, which are cheap, regulated, repairable, culturally accepted, and infrastructure-compatible  
-- **Cars**, which handle edge cases at massive scale  
-
-Any véli must survive three brutal comparisons:
+Any véli has to hold up in three comparisons:
 
 1. Against the bike: cost, simplicity, regulation, repairability  
 2. Against the car: comfort, perceived safety, legitimacy  
-3. Against inertia: doing nothing costs nothing  
+3. Against inertia: doing nothing costs nothing (now). 
 
-If a véli is only *slightly* better on a few dimensions, it loses.
+A véli that is only *slightly* better on a few of these dimensions loses.
 
-As Philippe Meda argues in  
-[“The Véli Question: Can a ‘good’ idea become a market?”](https://www.icopilots.com/the-veli-question-can-a-good-idea-become-a-market/)  
-markets do not buy virtue. They buy outcomes.
+As Philippe Meda argues in
+[“The Véli Question: Can a ‘good’ idea become a market?”](https://www.icopilots.com/the-veli-question-can-a-good-idea-become-a-market/),
+markets buy outcomes and do not pay for virtue.
 
 ---
 
-## IV - Reframing the Problem: Who Pays, Who Uses, Who Benefits
+## IV - Who pays, who uses, who benefits
 
-A useful way to de-romanticize mobility is to split roles.
+Separating these three roles gives a less romantic picture of mobility.
 
 ### 1. Who pays?
 - Households (purchase, insurance, maintenance)
@@ -103,97 +88,95 @@ A useful way to de-romanticize mobility is to split roles.
 ### 2. Who uses?
 - Often only one adult
 - Vehicles idle most of the time
-- Capacity massively underutilized
+- Capacity massively underused
 
 ### 3. Who benefits?
 - Individual: flexibility, time savings
-- Employer: punctuality, labor pool from a much larger area
+- Employer: a labour pool drawn from a much larger area
 - A few large companies: selling oil, parts, cars, insurance, ...
 - Society: suffers from the externalities
 
-
-Cars collapse these roles into one illusion:  
+A car bundles these roles together, which creates an illusion:  
 *the user thinks they pay the full cost, but they don’t.*
 
 ---
 
 ## V - Economic Choice Under Real-Life Constraints
 
-This builds on the motility framework introduced earlier.  
-We treat **access, competence, and appropriation** as given constraints that shape economic behavior.  
-What follows focuses strictly on **cost structures, substitution thresholds, and economic choice**.
+This section expand on the motility framework introduced in [Chapter 3](/humans/).  
+We take **access, competence and appropriation** as given constraints on economic behaviour, and look only at **cost structures, substitution thresholds and economic choice**.
 
-People do not choose mobility modes by optimizing energy, speed, or emissions.  
-They choose among **viable options** given their income, habits, household structure, and coordination needs.
+People choose among the options that are **viable** for them, given their income, habits, household structure and coordination needs.
 
 ---
 
-### 1 - A few Household Mobility Scenarios, Public Transport, and Feasible Choices
+### 1 - Household scenarios and public transport
 
-Mobility choices emerge from the interaction between **public transport pricing**, **coordination needs**, and **redundancy costs**.
-Public transport can either simplify life by replacing cars or, paradoxically, make alternatives harder to justify once it is already paid for.
+Mobility choices come from the interaction between **public transport pricing**, **coordination needs** and **redundancy costs**.
+Public transport can make life simpler by replacing a car. It can also, paradoxically, make other alternatives harder to justify once the subscription is already paid for.
 
-We describe a few broad categories. They are not exhaustive, and real households sit along a spectrum of unique lives, but they help make the argument concrete.
+We describe a few broad categories below. They are not exhaustive, and real households sit somewhere along a spectrum, but they make the argument more tangible.
 
 
 #### A) Dense urban, aligned life  
-Home, work, and social life are concentrated within a dense urban fabric, with frequent and reliable public transport.
+Home, work and social life are concentrated in a dense urban area with frequent, reliable public transport.
 
 - Urban PT subscription: **~120–180 CHF / month**
 - Walking, bike, cargo bike
 - Car: optional or absent
 
 Here, public transport acts as a **coordination backbone**.  
-Once the subscription is paid, marginal trips feel “free,” lowering the incentive to add another vehicle.
+Once the subscription is paid, extra trips feel “free,” so there is little incentive to add another vehicle.
 
-Economically and functionally, the bike-PT system already dominates.  
-A véli struggles to justify itself unless it replaces specific trips that PT handles poorly (time, comfort, reliability), which is rare in this context.
+Economically and functionally, the combination of bike and PT already dominates.  
+A véli struggles to justify itself unless it replaces specific trips that PT handles poorly (time, comfort, reliability), and those are rare in this context.
 
 
 #### B) City-to-city commuter  
-Regular long-distance travel between major urban centers.
+People in this group travel regularly between major urban centres.
 
 - General pass (AG): **~450 CHF / month**
-- Car: generally high in total cost, with higher stress and variability
+- Car: generally high in total cost, with more stress and variability
 
-The AG creates a **high sunk cost** with maximal coverage.  
-Once paid, it crowds out intermediate solutions: adding a light vehicle does not reduce the PT cost and adds little marginal utility.
+The AG is a **high sunk cost** that covers almost everything.  
+Once it is paid, it crowds out intermediate solutions: a light vehicle does not reduce the PT cost and adds little extra utility.
 
-Light vehicles do not compete here, neither economically nor cognitively.
+Light vehicles do not compete here, economically or cognitively.
 
 
 #### C) Peri-urban or rural household  
-Dispersed activities, weaker public transport, overlapping schedules.
+Activities are spread out, public transport is weaker, and schedules overlap.
 
-- Public transport: limited, fragmented, often **still paid** (partial subscriptions, school passes)
+- Public transport: limited, fragmented, and often **still paid for** (partial subscriptions, school passes)
 - Primary car: unavoidable
-- Second car: enables independence and schedule overlap
+- Second car: allows independence and overlapping schedules
 
-Here, public transport is neither cheap enough nor comprehensive enough to act as a backbone.  
-Instead, it coexists with the car without removing the need for redundancy.
+Public transport here is neither cheap enough nor comprehensive enough to act as a backbone.  
+It coexists with the car without removing the need for redundancy.
 
-The second car exists as a **coordination failure buffer**, not because it is loved, but because schedules break without it and public transport are not viable either economically or practically.
+The second car exists as a **buffer against coordination failures**. Households keep it because schedules break down without it and public transport is not viable, economically or practically.
 
-The only scenario where economic substitution is plausible is by replacing *redundancy*.
+In this scenario, economic substitution is only plausible if it replaces that *redundancy*.
 
 #### D) Fragmented household, mixed-mode commuting
-Multiple household members with overlapping but non-aligned schedules; some trips are local and frequent, others are occasional long-distance.
+Several household members have overlapping but unaligned schedules. Some trips are local and frequent, others are occasional and long-distance.
 
-Local PT (city zones): ~80–120 CHF / month × N local users
-Long-distance passes (AG): ~450 CHF / month × M occasional commuters
-véli: ~100–200 CHF / month amortized
-Shared car: ~250–1450 CHF / month (fuel, insurance, maintenance)
+- Local PT (city zones): ~80–120 CHF / month × N local users
+- Long-distance passes (AG): ~450 CHF / month × M occasional commuters
+- véli: ~100–200 CHF / month amortized
+- Shared car: ~250–1450 CHF / month (fuel, insurance, maintenance)
 
-Local public transport scales with each person who uses it locally, if two household members have frequent city trips, that's ~160–240 CHF / month total. Here, a véli becomes genuinely competitive: it avoids the monthly PT subscription entirely for short trips (shopping, school, local errands) while serving multiple users, yet costs far less than a second vehicle.
+Local public transport is paid per person, so if two household members make frequent city trips, that's ~160–240 CHF / month in total. In this situation a véli is competitive. For short trips (shopping, school, local errands) it removes the need for a local PT subscription entirely, it can be shared between several users, and it costs far less than a second vehicle.
 
-Long-distance passes also scale per person, making them expensive for multi-commuter households. But the car's fixed cost doesn't scale, one vehicle can group occasional commutes (carpooling to the train station, shared airport trips, weekend travel). A single véli + shared car + local PT à la carte can undercut the cost of two AG passes + full car ownership.
+Long-distance passes are also paid per person, which makes them expensive for households with several commuters. The car's fixed cost does not grow with the number of users, so one car can cover the occasional grouped trips (carpooling to the train station, shared airport trips, weekend travel). One véli, one shared car and local PT bought as needed can cost less than two AG passes plus full car ownership.
 
-Where véli competes here: Replacing repeated small PT expenditures and enabling car-free local trips while the car handles grouped, distance-dependent journeys.
+In this scenario the véli competes by replacing many small PT expenses and making local trips car-free, while the car handles grouped, distance-dependent journeys.
+
 ---
 
 ### 2 - The Reference Cost: A Typical Second Car (CH)
 
-For households in scenario C, the second car defines part of the economic benchmark.
+For households in scenario C, the second car sets part of the economic benchmark.
 
 A conservative monthly cost breakdown in Switzerland:
 
@@ -206,40 +189,34 @@ A conservative monthly cost breakdown in Switzerland:
 **Total:** **~250–1450 CHF / month**
 
 This cost is widely tolerated because it is:
-- fragmented across categories
+- spread across several categories
 - partly invisible (depreciation, parking)
-- normalized by long-standing car dependency
+- normalised by long-standing car dependency
 
-Public transport costs do not eliminate this expense;  
-they often **stack on top of it**, increasing total household mobility spending.
+Public transport costs do not replace this expense;  
+they often **stack on top of it**, which increases total household spending on mobility.
 
 ---
 
 ### 3 - The 100–200 CHF / Month Substitution Window
 
-Once the second-car cost is made explicit, a hard constraint appears.
-
-To substitute meaningfully, an alternative must sit well below the marginal cost of redundancy *and below the psychological threshold from public transport*.
+To be a meaningful substitute, an alternative has to cost well below the marginal cost of that redundancy, *and below the psychological threshold set by public transport*.
 
 - **<100 CHF / month**  
-  → low-friction experimentation, easy addition alongside PT
+  → low-friction experimentation, easy to add alongside PT
 - **100–150 CHF / month**  
   → rational second-car substitution
 - **>200 CHF / month**  
   → ideological or hobbyist choice
 
-Above **200 CHF / month**, an alternative no longer competes with a second car.  
-It competes with values, identity, or novelty but not budgets.
+Above **200 CHF / month**, an alternative no longer competes with a second car on budget. People who buy it at that price do so for their values, their identity or the novelty.
 
-This window defines upper bounds on:
+This window sets upper bounds on:
 - manufacturing cost
 - acceptable lifespan assumptions
 - insurance and liability models
 - maintenance burden
 - financing structure
-
-These are not design preferences.  
-They are **economic thresholds**.
 
 ---
 
@@ -255,14 +232,13 @@ Its economic hypothesis is narrow:
 > A vehicle that replaces the second car’s *function*  
 > while undercutting its *monthly marginal cost*.
 
-To remain within the substitution window, this implies:
+Staying within the substitution window requires:
 - extreme durability
 - minimal depreciation
 - low insurance exposure
 - predictable maintenance
 - capital-light production choices
 
-Any design choice that violates these constraints is a disqualifier.
 
 ---
 
@@ -270,86 +246,65 @@ Any design choice that violates these constraints is a disqualifier.
 
 In this framework:
 
-- **User** values independence and reduced coordination cost 
-- **Payer** seeks lower monthly outlay than a second car  
-- **Beneficiary** society and the planet (hopefully)
-
+- the **user** values independence and lower coordination costs
+- the **payer** wants a lower monthly outlay than a second car
+- the **beneficiary** is society and the planet (hopefully)
 
 Value is created by:
 - reducing redundant capital
 - lowering fixed mobility costs
 
-What is clear is the non-goal:
+We explicitly rule out:
 - extracting rent
 - feature gating
 - planned obsolescence
 
----
-
-### 6 - Economic Scope and Scale
-
-This is not a mass-market ambition.
-
-- **TAM**: all multi-car households  
-- **SAM**: households with short-to-medium daily trips and bike-compatible infrastructure  
-- **SOM**: households willing to substitute redundancy with a non-car vehicle  
-
-The SOM is small by design.  
-Viability here depends on **stability**, not volume.
+We don't want to be parasites; we want to make the world a better place.
 
 ---
 
-### 7 - What This Chapter Establishes
+### 6 - Conclusion
 
-This chapter does not argue that Neodrive will succeed.  
-It establishes the **economic conditions under which it could**.
+We set out the **economic conditions under which a véli can be economically viable**. The list is probably incomplete, but it is a good start.
 
 If the vehicle cannot:
 - stay below the 150 CHF / month threshold
 - replace second-car functionality
 - avoid increasing coordination or cognitive cost
 
-then no amount of ethical intent or technical elegance will compensate.
-
-Markets do not negotiate with good intentions. 
-They only respond to relieved constraints.
+then ethical intent and technical elegance will not make up for it.
 
 ---
 
 ## VI - Industrial Reality and Value Lock-In
 
-Cars are cheap not because they are elegant.  
-They are cheap because they are **standardized mistakes produced billions of times**.
+Cars are cheap because they are **standardised mistakes produced billions of times**.
 
-This creates brutal advantages:
+That scale gives them large advantages:
 - custom parts at near-raw-material cost 
-- amortized tooling and certification 
-- massive learning curves 
+- amortised tooling and certification 
 
-Small-scale innovation is punished:
+Small-scale innovation is penalised:
 - bespoke components destroy economies of scale 
 - certification costs do not scale down 
 - supply chains do not care about ethics
 
 This is **value lock-in**.
 
-For Neodrive, the implication is clear:
+For Neodrive, it means:
 > We cannot out-car the car.
 
-We must:
+So we have to:
 - reuse existing industrial ecosystems  
-- rely on commodity parts  
-- prioritize repairability over optimization  
+- rely on commodity parts 
+- prioritise repairability over optimisation  
 - accept imperfection and trade-offs  
-
-An imperfect vehicle that lasts 20 years beats a beautiful, expensive one that never makes it to market.
 
 ---
 
-## VII - Ethics Without Illusions
+## VII - Ethics and the market
 
-Markets do not reward virtue.  
-They sometimes tolerate it when it is cheap.
+As previously explained, markets do not reward virtue but they tolerate it when it is cheap.
 
 Our ethical constraints are not selling points:
 - long lifespan  
@@ -357,19 +312,13 @@ Our ethical constraints are not selling points:
 - open knowledge  
 - refusal of rent extraction  
 
-These do not justify existence.  
-They justify **how** we operate *if* existence is earned.
-
-Ethics are just extra constraints, economically speaking, and morality is not rewarded by the market.
+It's just extra difficulty because we have an ethical compass.
 
 ---
 
-## VIII - What Neodrive Is Actually Trying to Prove
+## VIII - What Neodrive is trying to prove
 
-Neodrive is not a promise.  
-It is a test.
-
-We aim to explore whether a vehicle can:
+Our project is a test: we want to find out whether a vehicle can:
 
 - replace a second car and reduce negative externalities on the environment
 - cost less than **150 CHF / month**  
@@ -378,7 +327,7 @@ We aim to explore whether a vehicle can:
 - last **20+ years**  
 - without betting on regulatory miracles  
 
-all of that to gain a foothold, drive economies of scale, and hopefully start replacing the rest of the cars by being brutally cheaper.
+If it can, that is how it gains a foothold, drives economies of scale, and hopefully starts replacing the rest of the cars by being brutally cheaper once the volume makes the competition fair.
 
 In practice, that means designing a vehicle that [can cost less than 5k CHF to manufacture at a volume of a dozen per year.](https://www.youtube.com/watch?v=XAYhNHhxN0A)
 

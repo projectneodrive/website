@@ -6,39 +6,39 @@ url: "/physics/"
 
 There are the laws of men, and the laws of nature. The latter cannot be broken.
 **Dura lex, sed lex!**
-At human scale, a few parameters dominate almost everything.  
+At human scale, a handful of parameters decide almost everything.  
 
-## I - Mass matters everywhere
+## I - Mass
 
-Weight drives almost everything: the resources needed to build a vehicle, the energy required for every acceleration, climb, or stop.  
-It increases rolling resistance, amplifies non-exhaust pollution, and multiplies the energy involved in crashes.  
+Weight drives the resources needed to build a vehicle and the energy needed for every acceleration, climb and stop.  
+It increases rolling resistance, adds to non-exhaust pollution, and multiplies the energy involved in a crash.  
 
-Reducing mass is one of the most effective ways to reduce environmental and safety impact across the system.  
-Higher mass requires heavier tires, often with worse rolling resistance and more particle generation, which compounds the inefficiency.
+Reducing mass is one of the most effective ways to reduce a vehicle's environmental and safety impact.  
+A heavier vehicle also needs heavier tyres, which often have worse rolling resistance and shed more particles, so the inefficiency compounds.
 
-## II -Speed is expensive
+## II - Speed and aerodynamic drag
 
 Aerodynamic drag grows with the square of speed, and the power required to overcome it grows with the cube.
 Some automakers historically ignored aerodynamics, hoping to brute-force physics with bigger engines.
-As Enzo Ferrari famously quipped:
+As Enzo Ferrari said:
 
 > “Aerodynamics are for people who can’t build engines.”
 
 We can now gently remind Signor Ferrari that drag grows with the **square** of speed, engine power grows linearly at best, and thus, horsepower cannot escape air resistance. 
-Shape and frontal area matters more.
+Shape and frontal area matter more.
 
-## III - Aerodynamics matter sooner than intuition suggests
+## III - Aerodynamics at low speed
 
-At 20–30 km/h, drag already dominates rolling resistance.  
-Frontal area, flow separation, and shape are just as important as drivetrain efficiency.  
-Lightweight, slender designs reduce energy use before even touching the question of energy storage.
+At 20–30 km/h, drag already dominates rolling resistance. (In practice, for cars this speed is generally greater due to the added losses of climate control and infotainment)
+Frontal area, flow separation and shape are just as important as drivetrain efficiency.  
+This is why a light, slender design cuts energy use before the question of energy storage even comes up.
 
 ## IV - Powertrain efficiency
 
 Thermal engines are inherently limited: rarely above 40% at their single best operating point, and closer to **20% averaged over a real drive cycle**.  
-Electric motors can exceed 80% efficiency, dramatically reducing the energy cost per kilometre.
-But as we saw with EVs, powertrain efficiency alone does not solve the issue.
-The embodied energy of a now heavier and more resource-intensive vehicle cancels out a significant share of the benefit.
+Electric motors can exceed 80% efficiency, which greatly reduces the energy cost per kilometre.
+But as electric cars have shown, powertrain efficiency alone does not solve the problem.
+Battery energy density is much lower than petrol and the embodied energy of a heavier, more resource-intensive battery and thus vehicle cancels out a significant share of the benefit.
 
 ## V - Safety
 
@@ -46,34 +46,31 @@ Imagine driving a tank: you may feel invincible inside, but everyone around you 
 A heavier car may protect its occupants, but collisions with lighter vehicles or users transfer enormous energy.  
 If you need an illustration of the phenomenon, [click here](https://www.youtube.com/watch?v=2UHS883_P60).
 
-Designing for safety is therefore an ethical as well as technical problem:  
-we cannot optimize only for occupants without considering others.  
+Safety is therefore an ethical problem as well as a technical one: we cannot design only for the occupants and ignore everyone else.  
 
 ## VI - Range and energy storage
 
-Batteries are not perfect, they are like chemotherapy: not harmless, but necessary in some context.  
-The “poison” is proportional to how much you carry. Massive batteries increase critical-mineral extraction, weight penalties, and inefficiency.  
+Batteries are a bit like chemotherapy: not harmless, but necessary in some contexts.  
+The “poison” is proportional to how much you carry. Large batteries mean more critical-mineral extraction, more weight and lower efficiency.  
 
-Range should be treated realistically. Most daily trips are 20 to 50 km.  
-We can design batteries for that reality, smaller, lighter, more repairable, because our vehicle efficiency drastically reduces energy needs. 
+Range should be sized realistically. Most daily trips are 20 to 50 km, and because our vehicles need far less energy, the battery for that distance can be smaller, lighter and easier to repair.
 
-Furthermore, the removal of conflict minerals from the equationn like cobalt can also help with the human rights aspect. Such chemistry are commercialy available aldready like Lithium Iron Phosphate (LFP).
+Removing conflict minerals such as cobalt from the battery also helps on human rights. Chemistries without cobalt, like lithium iron phosphate (LFP), are already commercially available at the expense of half the energy density.
 
-
-Other storage ideas deserve exploration too, such as compressed air or other clever way of storing the required energy.
+Other storage ideas deserve exploration too, such as compressed air or other clever ways of storing the energy needed.
 
 > **“Newton’s third law – the only way humans have ever figured out of getting somewhere is to leave something behind.” -  TARS, Interstellar**
-Whether it’s a horse on a military campaign or a spaceship in orbit, the further one wants to go, the more fuel or food must be carried, which in turn increases consumption to carry it in the first place. 
+Whether it’s a horse on a military campaign or a spaceship in orbit, the further you want to go, the more fuel or food you must carry, and carrying it increases consumption in turn. 
 It’s not rocket science… though in rocketry, it’s formalized as the [Tsiolkovsky rocket equation](https://en.wikipedia.org/wiki/Tsiolkovsky_rocket_equation).
 
-## V - compound effect
+## VII - The combined effect
 ![Efficiency plot](https://raw.githubusercontent.com/projectneodrive/efficiency-frontier/main/Efficiency.png "Efficiency Plot")
 
-This plot illustrates how energy consumption varies with speed across a range of vehicles. Modern petrol cars, like a typical hatchback, and historical models, such as the Citroën 2CV, show high energy use at even moderate speeds. In the decades between the 2CV and the modern petrol car, little to no progress was made in efficiency terms. Electric cars, such as a Tesla Model 3 or a Prius in electric mode, achieve lower energy per kilometer, but the gains are relatively modest, on the order of 3–5 times. Light vehicles, on the other hand — like the CityEL or the Twike, both designed almost 50 years ago — sit far below conventional and electric cars in energy use, especially at urban speeds (20–50 km/h). This shows that efficiency is not a matter of technology but of thoughtful design. Trains also show strong efficiency at higher speeds, thanks to low rolling resistance and to aerodynamic drag being shared across a very large number of passengers, though this varies wildly with train occupancy.
+The plot shows how energy consumption varies with speed across a range of vehicles. Petrol cars, both a typical modern hatchback and older models such as the Citroën 2CV, use a lot of energy even at moderate speeds, and in the decades between the 2CV and the modern hatchback there was little to no progress in efficiency. Electric cars, such as a Tesla Model 3 or a Prius in electric mode, use less energy per kilometre, but the gain is fairly modest, on the order of 3–5 times. Light vehicles like the CityEL and the Twike, both designed almost 50 years ago, sit far below conventional and electric cars, especially at urban speeds (20–50 km/h). Their advantage comes from their design, since the technology in them is decades old. Trains are also very efficient, because they have a very long service life and run at cruising speed with few stops, their rolling resistance is low, and aerodynamic drag is shared between a very large number of passengers, though this varies a lot with how full the train is.
 
-This plot highlights a fundamental insight: **vehicle mass and aerodynamics dominate energy consumption**, and lighter, streamlined designs achieve massive efficiency gains before even considering the type of powertrain. It emphasizes why reducing weight and frontal area is critical for sustainable mobility, particularly for city travel where conventional cars are extremely overpowered for the task.
+In this plot, **vehicle mass and aerodynamics dominate energy consumption**. A lighter, more streamlined vehicle saves a large amount of energy before the type of powertrain even comes into it. This applies most in the city, where conventional cars are heavily overpowered for the task.
 
-[If you want a more in-depth overview, the first chapters of this document might interest you](https://github.com/nathmo/velomobile/blob/main/PersonalMobility-2.pdf)
+For a more in-depth overview, see the first chapters of [this document](https://github.com/nathmo/velomobile/blob/main/PersonalMobility-2.pdf).
 
 ---
 

@@ -4,11 +4,9 @@ weight: 5
 url: "/why/"
 ---
 
-Before the vehicles and the modules, the reasoning that produced them.
+These eight chapters set out the reasoning behind the project.
 
-These seven chapters are the case for the whole project.
-
-They are meant to be read in sequence, but each one stands on its own.
+They are intended to be read in order but each should still make sense on its own.
 
 ---
 
@@ -16,27 +14,28 @@ They are meant to be read in sequence, but each one stands on its own.
 Why cars are inefficient, polluting, and overkill for most trips.
 
 ### {{< icon "compass" >}} [Chapter 2: Our Approach](/approach/)
-How we're bridging the gap toward sustainable personal mobility.
+Why we build a series of light intermediate vehicles and test them with real users instead of just buying them / focusing on one architecture.
 
 ### {{< icon "users" >}} [Chapter 3: Designing for Humans](/humans/)
-Understanding what people actually need from their transportation.
+The needs, many of them hard to measure, that decide whether people actually use a mode of transport.
 
 ### {{< icon "scale" >}} [Chapter 4: Living Within Limits](/limits/)
-Working within the constraints of resources and sustainability.
+The climate, material and land limits a vehicle has to respect, and why electrification alone does not meet them.
 
 ### {{< icon "zap" >}} [Chapter 5: The Laws of Physics](/physics/)
-The fundamental principles that shape vehicle design.
+How mass, speed, aerodynamics and battery size set a vehicle's energy use and its danger to others.
 
 ### {{< icon "trending-up" >}} [Chapter 6: Making It Viable](/economic/)
 The economic conditions under which this could work, and the cost threshold that disqualifies it.
 
 ### {{< icon "puzzle" >}} [Chapter 7: The Missing Layer](/missing-layer/)
-The four barriers that stop a small team buying the parts this vehicle needs, and what we do about them.
+The barriers that stop a small team from buying the vehicles or the parts, and what we do about it.
+
+### {{< icon "gavel" >}} [Chapter 8: The law of men](/law/)
+The Swiss vehicle categories a véli can fall into, and what each one allows and requires.
 
 ---
 
-Chapters 1 to 5 establish what the vehicle must be. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building its parts first.
-
-What came out of that reasoning is in [Vehicles](/vehicles/), [Modules](/modules/), and [Research](/research/).
+Chapters 1 to 5 try to define the envelope within which the vehicle can exist. Chapter 6 establishes what it must cost. Chapter 7 explains why building it requires building some of its parts first. Chapter 8 summarises the legal categories it has to fit in.
 
 {{< social >}}

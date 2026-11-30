@@ -4,16 +4,14 @@ weight: 20
 url: "/vehicles/"
 ---
 
-Complete vehicles, as opposed to the [modules](/modules/) they are assembled from.
+This section is for complete vehicles, as opposed to the [modules](/modules/) they are assembled from. There is only one so far...
 
-There is one so far. That is the honest state of the project, and this page will say so until it changes.
-
-Each vehicle is a **research instrument, not a product**. Its job is to answer specifics questions, and it is judged on whether it answered it, not on whether it is finished, pretty, or reliable. We publish what broke, because [Chapter 2](/approach/) commits us to publishing failures and because the failures are where the information is.
+Each vehicle is a **research instrument** whose job is to answer specific questions.
 
 ---
 
 ### {{< icon "box" >}} [SUV1](/vehicles/SUV1/)
-Foam-cored glass fibre composite frame. Barely rolling, structurally instructive, and the reason several of the modules exist.
+It has a foam-cored glass fibre composite frame. It barely rolls, but building it taught us a lot about structure, and it is the reason several of the modules exist.
 
 **Status:** built · superseded
 
@@ -25,13 +23,10 @@ Foam-cored glass fibre composite frame. Barely rolling, structurally instructive
 - what it is made of, what it weighs, what it cost
 - which [modules](/modules/) it uses, and at which revision
 - what failed, and what we changed as a result
-- kilometres driven, and by whom
-
-That last line matters more than the others. [Chapter 2](/approach/) argues that the scarce resource in this field is not vehicle designs but **real usage data from people who are not us**. Until a vehicle here has logged kilometres from an outside rider, the project has not yet done the thing it says is most valuable.
+- kilometres driven, and by whom along with the experience. This is the scarce resource in this field as **real usage data** is hard to find.
 
 ## Why building instead of buying
-You might ask: why not purchase existing véli to gather usage data?
-
-Production vélis cost 10,000+ CHF. Our first prototype cost less than a third of that. If we had enough to buy a few commercially available véli, it would be done already. Plus, there is more to learn by doing it ourselves.
+Production vélis cost 10,000+ CHF, and our first prototype cost less than a third of that. If we had the money to buy a few commercial vélis, we would have done it already. (You can change that with a donation :)
+We also learn more by building them ourselves and it's very fun to do so (if it wasn't, this project would probably not exist anyway).
 
 {{< social >}}

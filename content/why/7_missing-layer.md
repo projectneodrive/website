@@ -4,111 +4,95 @@ weight: 65
 url: "/missing-layer/"
 ---
 
-The previous chapter concluded that we cannot out-car the car, and that survival depends on reusing existing industrial ecosystems rather than inventing our own.
+The previous chapter concluded that we cannot out-car the car without the volume that goes with it, and that the project depends on reusing existing industrial ecosystems instead of inventing our own.
 
-This chapter is about what happens when you try to do exactly that, and discover that for this class of vehicle, **the ecosystem is not open to anyone buying fewer than a few hundred units** and that even when it lets you in, what you get still needs a great deal of work before it is usable.
+When we tried, we found that for this class of vehicle **the ecosystem is closed to anyone buying fewer than a few hundred units**, and even when it does let you in, what you get still needs a lot of work before it is usable.
 
 ---
 
-## I - Two Mature Ecosystems, and a Hole Between Them
+## I - What the bicycle and car ecosystems don't sell
 
-If you are building a bicycle, you can buy almost everything. Hub standards, disc mounts, bottom brackets, headset dimensions, and thread pitches are documented and largely interchangeable. Parts ship in quantities of one, usually with a datasheet, and any bike shop in Europe can service them twenty years later.
+If you are building a bicycle, you can buy almost everything. Hub standards, disc mounts, bottom brackets, headset dimensions and thread pitches are documented and largely interchangeable. Parts ship in quantities of one, usually with a datasheet, and any bike shop in Europe can service them twenty years after you bought them.
 
-If you are building a car, the ecosystem is larger still: tier-one suppliers, a vast aftermarket, and decades of standardization.
+If you are building a car, the ecosystem is even larger: tier-one suppliers, a vast aftermarket and decades of standardisation.
 
-Both are mature. Both let a small team assemble a vehicle out of parts that other people manufacture, document, and support.
+Both ecosystems are mature, and both let a small team assemble a vehicle from parts that other people manufacture, document and support.
 
-The intermediate vehicle sits between them, and it needs things neither ecosystem sells:
+An intermediate vehicle falls between them, and it needs things that neither ecosystem sells:
 
-- a kW-class drive that can be **commanded and instrumented**, not just switched on
+- a kW-class drive at a compatible price-point
 - a control bus that accepts more than a throttle and a brake cutoff
 - steering that can be mounted on an arbitrary chassis
 - a way to convert pedalling into electrical power without a chain line
 - structure and enclosure for a vehicle that is neither a bicycle frame nor a full car.
 
-None of these is impossible to obtain, and it would be dishonest to claim otherwise. Almost everything on that list exists somewhere, in production, made by someone competent. **The barrier is never existence.** It is one of four things, and they require completely different responses:
+Almost everything on that list exists somewhere, in production, made by someone competent. What stops us is always one of the following four things:
 
-**1. Minimum order quantity.** The part is real, mature, and sold only business-to-business, in hundreds, with lead times in months. A team that needs one to find out whether the concept is even worth pursuing cannot get past the sales process. Nothing is missing except access, transparent pricing and freely accessible datasheet.
+**1. Minimum order quantity.** The part is sold only business-to-business, in hundreds, with lead times of several months. A team that needs one unit to find out whether the concept is even worth pursuing cannot get through the sales process. The only things missing are access, transparent pricing and freely available datasheets.
 
-**2. Sold, but not usable as delivered.** The hardware is cheap and available in ones. It also arrives with a thin datasheet and firmware written for a different application, and turning it into something that drives your motor reliably is weeks of work. You bought a component; you did not buy a working subsystem.
+**2. Sold, but not usable as delivered.** The hardware is cheap and sold in single units. It also comes with a thin datasheet and firmware written for a different application, and getting it to drive your motor reliably takes weeks of work. What you get is a part that still has to be turned into a working subsystem.
 
-**3. Sold only as a closed system.** You can buy it, but only as a matched bundle you may not modify, instrument, or extend. Adding a function the vendor did not anticipate is not an engineering problem but a licensing one.
+**3. Sold only as a closed system.** You can buy it, but only as a matched bundle that you may not modify, instrument or extend. Adding a function the vendor did not anticipate becomes a licensing problem.
 
-**4. Not sold as a product at all.** Every constituent part is a commodity; the *assembly*, or the interface between the parts, is not something anyone sells at this scale.
+**4. Not sold as a product at all.** Every part is a commodity, but nobody sells the *assembly*, or the interface between the parts, at this scale.
 
-The practical effect on a small team is the same in all four cases.
+For a small team, the result is the same in all four cases: the part cannot simply be bought and used out of the box.
 
 ---
 
-## II - The Walled Garden in Propulsion
+## II - Closed propulsion systems
 
-Electric propulsion for light vehicles looks, at first glance, like a solved commodity problem. It is not.
-
-What is actually for sale is a **bundle**: motor, battery, display, and throttle, sold as a matched set, speaking a closed protocol. Inside the bundle everything works. Step outside it and you find:
+Electric propulsion for light vehicles looks like a solved commodity problem. In practice, what is for sale is a **bundle**: motor, battery, display and throttle, sold as a matched set that speaks a closed protocol. Everything works as long as you stay inside the bundle. Once you step outside it, you find:
 
 - undocumented or deliberately obscured communication between components
 - no supported way to add a function the vendor did not anticipate
 - integration of anything custom gated behind OEM agreements and volume commitments
 
-You are not buying components. You are buying a **system you are not allowed to modify**.
+In other words, you are buying a **system you are not allowed to modify**, which is a bummer if you want to try many variations in quantities of one.
 
-For a research project this is fatal, because the entire method depends on changing one variable at a time and measuring what happens.
-
-But the deeper problem is not ours. It is the one described in [Living Within Limits](/limits/): **these vehicles do not die of mechanical wear.** They die when a vendor stops supporting a display, discontinues a protocol, or declines to sell a replacement controller. The mechanical parts of an e-bike routinely outlive the electronics that command them. Lock-in is not merely a commercial annoyance; it is a mechanism of premature obsolescence, and therefore a sustainability problem.
+The larger problem goes beyond our project and ties back to [Living Within Limits](/limits/): **these vehicles are usually scrapped because of their electronics**: a vendor stops supporting a display, discontinues a protocol or declines to sell a replacement controller. The mechanical parts of an e-bike routinely outlive the electronics that control them. Lock-in therefore causes premature obsolescence, which makes it a sustainability problem as well as a commercial annoyance.
 
 A vehicle designed to last twenty years cannot be built on a drivetrain whose lifespan is set by someone else's product roadmap.
 
 ---
 
-## III - The B2B Wall in Pedal Generation
+## III - Pedal generators sold only to businesses
 
-Chainless pedal generation, where the rider's effort produces electricity rather than turning a chain, is not exotic. It exists, it works, and it is in production.
+Chainless pedal generation, where the rider's effort produces electricity instead of turning a chain, already exists and is in production.
 
-We found three suppliers. All three sell business-to-business only, with either minimum order quantities in the hundreds, lead times measured in months or devkit that cost more than a small car.
+We found three suppliers. All three sell business-to-business only, with minimum order quantities in the hundreds, lead times of several months, or development kits that cost more than a small car.
 
-The part exists. It works. It is simply not for sale to anyone ordering fewer than a few hundred.
-
-This is the ordinary condition of the category The component is technically mature and commercially unreachable at the same time, and the gap between those two states is precisely where small teams, research groups, and independent builders are stopped.
+That is the normal situation in this category: the component is technically mature and commercially out of reach at the same time, and small teams, research groups and independent builders get stuck in the gap between the two.
 
 ---
 
-## IV - Why Firmware Is the Highest-Leverage Gap
+## IV - Why firmware matters most
 
-One gap is different from the others.
+Field-oriented control hardware has become extremely cheap. Boards that can drive kW-class motors cost around **30 CHF**, so the silicon is not the bottleneck. What is missing is documentation and firmware. These boards are sold into neighbouring markets, with thin datasheets and control software that doesn't handle the particular demands of an e-bike hub motor: high pole count, high inductance, low Kv, and hall sensors. We could buy a specialised controller instead, but then we are back at the first barrier, or paying an order of magnitude more for it.
 
-Field-oriented control hardware has become extremely cheap. Boards capable of driving kW-class motors are available for around **30 CHF**. The silicon is not the bottleneck. What is missing is documentation and firmware: these boards are sold into adjacent markets, with thin datasheets and control software that does not anticipate the particular demands of an e-bike hub motor, which is high pole count, high inductance, low Kv, and hall-sensored. Sure we could also buy specialised controller but we fall back to the first issue or the price is a magniture order higher.
+So the only barrier to an open, instrumentable, kW-class drive is **a few thousand lines of well-tested and documented code.**
 
-So the barrier to an open, instrumentable, kW-class drive is not cost, manufacturing, or supply chain. **It is a few thousand lines of code that nobody has written down and published.**
+Unlike any mechanical part, firmware costs essentially nothing to copy. One team writes it once, and every team after that gets it for the price of a download.
 
-Firmware has a property that no mechanical part shares: it costs essentially nothing to replicate. One team writes it once; every team afterwards gets it for the price of a download.
-
-We are not the first to see this. [VESC](https://vesc-project.com/) has done exactly this for the electric skateboard and light EV world, and it remains the reference for what open motor control should look like. Our work is narrower: adapting this approach to the cheapest available FOC hardware and to e-bike hub motors specifically, a combination that VESC's hardware ecosystem does not target and that its tuning defaults do not suit.
-
-<!-- TODO: publish a benchmark : cost per kW, efficiency map, and thermal behaviour against both a VESC-class board, a stock e-bike controller and our 30 CHF board. -->
+[VESC](https://vesc-project.com/) has already done this for electric skateboards and light EVs, and it remains the reference for what open motor control should look like, but it remains quite expensive. Our work is narrower: we are adapting the same approach to the cheapest available FOC hardware and to e-bike hub motors.
 
 ---
 
-## V - Building the Layer Instead of the Exception
+## V - Building parts that others can reuse
 
-There is an apparent contradiction between the last chapter and this one. [Making It Viable](/economic/) argued that bespoke components destroy economies of scale and that custom parts are a disqualifier. This chapter argues that we had to build our own drive electronics, controls, steering, and pedal generator.
+This chapter seems to contradict the previous one. [Making It Viable](/economic/) argued that bespoke components destroy economies of scale and that custom parts are a disqualifier, but bear with us:
 
-Both are true, and they resolve like this:
+> **"Use commodity parts" only works as a rule if a commodity layer exists.**
+> Where it does not, the rule still applies one level down: *build the missing part out of commodity parts, so that it can become a commodity too.*
 
-> **"Use commodity parts" is only an instruction if a commodity layer exists.**
-> Where it does not, the principle does not disappear. It moves down one level, and becomes: *build the missing part our of commodity part so that it can also become commodity.*
+A part built as a one-off for our prototype and a part built to become someone else's commodity are different objects, even if they do the same job. The second kind has to be documented, has to use parts that will still be available in five years, has to be reproducible by a team that never talks to us, and has to be published under a licence that allows all of that.
 
-This distinction has consequences for how we work. A part built as a one-off for our prototype and a part built to become someone else's commodity are not the same object, even if they do the same job. The second one has to be documented, has to use parts that are still purchasable in five years, has to be reproducible by a team that will never speak to us, and has to be published under a licence that permits all of that.
-
-That is the standard every module in this project is held to. Each one exists because buying it turned out to be blocked by one of the four barriers above, and each one is documented so that the next team runs into the barrier once rather than repeatedly.
-
-The parts catalogue for this category is not missing so much as **closed**, priced for volumes we do not have, or shipped in a state that still needs weeks of work. We are writing the open pages of it.
-
-
+That is how we hope to solve the issue. Each module exists because buying it turned out not to be viable, so we document it so that the next team doesn't have to get past the same barrier again.
 
 **[See the modules →](/modules/)**
 
 ---
 
-*[← Chapter 6: Making It Viable](/economic/) · [All chapters](/why/) · [Build With Us →](/join/)*
+*[← Chapter 6: Making It Viable](/economic/) · [All chapters](/why/) · [Chapter 8: The law of men →](/law/)*
 
 {{< social >}}

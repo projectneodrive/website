@@ -7,9 +7,9 @@ url: "/modules/pedal-by-wire/"
 **Status:** in development
 <!-- TODO: last updated -->
 
-Chainless pedal generation: the rider turns a generator, the generator charges the pack, the motor drives the wheel. We get full freedom to put the pedal wherever we need.
+With chainless pedal generation, the rider turns a generator, the generator charges the pack, and the motor drives the wheel. This leaves us free to put the pedals wherever we need them.
 
-Built from a large drone BLDC motor and a gearbox, because the commercial version unobtainium.
+We built ours from a large drone BLDC motor and a gearbox, because the commercial version is unobtainium.
 
 ---
 
@@ -17,9 +17,9 @@ Built from a large drone BLDC motor and a gearbox, because the commercial versio
 
 *[Barrier 1](/missing-layer/): minimum order quantity.*
 
-The purest example of it in the whole project.
+This module is the clearest example of that barrier.
 
-Chainless pedal generation is not experimental. It is in production, and shipping in commercial cargo bikes today. It is a solved problem, and we are not claiming to have invented anything.
+Chainless pedal generation is already in production and ships in commercial cargo bikes today. We did not invent it.
 
 We found three suppliers. **All three sell business-to-business only, and none of them publishes enough to evaluate the part before entering a sales process.**
 
@@ -29,63 +29,63 @@ We found three suppliers. **All three sell business-to-business only, and none o
 | [Cixi PERS](https://www.cixi.life/fr/technologie-pers) | None. Documentation is behind an NDA. | ~10 kCHF development kit |
 | [Schaeffler Free Drive](https://www.schaeffler.de/en/products-and-solutions/powertrain-chassis/free-drive-generator/) | None. Sparse online presence beyond the product page. | Contact form |
 
-No torque curve, no efficiency figure, no cadence range, no mass, no mechanical interface. Every route to a specification runs through a salesperson.
+There is no public torque curve, efficiency figure, cadence range, mass or mechanical interface, so every route to a specification runs through a salesperson.
 
-**Cixi is the only one we actually pursued, and the answer was unambiguous: we could not afford it a development kit, for a part whose unit price is probably closer to 1 000 CHF**, with the documentation needed to integrate it available only under NDA. That is an entirely reasonable offer to a manufacturer planning a production run. It is not an offer to a team asking whether the concept is worth pursuing at all. and an NDA on the datasheet would leave us unable to publish what we learned and is imcompatible with our ideal of repairability.
+**Cixi is the only one we actually pursued, and the answer was unambiguous: a development kit we could not afford, for a part whose unit price is probably closer to 1 000 CHF**, with the documentation needed to integrate it available only under NDA. That offer is reasonable for a manufacturer planning a production run, but it does not work for a team that is still asking whether the concept is worth pursuing. An NDA on the datasheet would also stop us from publishing what we learned, and it is incompatible with our commitment to repairability.
 
-We did not contact Mando or Schaeffler, and that is a decision rather than an oversight. With nothing published, opening a conversation means asking a large supplier to spend time qualifying a customer who wants one unit, cannot commit to volume, and intends to publish. We already know how that ends, and we would not be allowed to write down the result. **The absence of public data is itself the finding**, and it is the finding this page exists to record.
+We chose not to contact Mando or Schaeffler. With nothing published, opening a conversation means asking a large supplier to spend time qualifying a customer who wants one unit, cannot commit to volume, and intends to publish. We already know how that ends, and we would not be allowed to publish the result. What we can record here is that **no public data exists**.
 
 ---
 
 ## What they feel like
 
-From our personal experience, pedal feel differs enormously between two products that do nominally the same thing.
+In our experience, pedal feel differs enormously between two products that nominally do the same thing.
 
-**Mando SPM**, which we rode at Spezi 2026 : Pedal input and vehicle response are plainly decoupled: you pedal, and roughly **two to three seconds later** the vehicle begins to accelerate. The lag dominates the experience. It works, but it does not feel like riding anything.
+**Mando SPM**, which we rode at Spezi 2026: pedal input and vehicle response are plainly decoupled. You pedal, and roughly **two to three seconds later** the vehicle begins to accelerate. The lag dominates the experience. It works, but it feels detached from the vehicle.
 
-**Cixi PERS** is the opposite: a very well finished pedal experience with genuine resistance feedback, close to what a mechanical drivetrain gives you.
+**Cixi PERS** is the opposite: a very well finished pedal experience with resistance feedback, close to what a mechanical drivetrain gives you.
 
-That contrast is worth highlighting, because it partly answers one of our own [open questions](#open-questions) before we started. Pleasant pedal feel with no mechanical connection is clearly **achievable**. The remaining question is about user reception and which one is actually preffered.
+The contrast partly answered one of our own [open questions](#open-questions) before we had even started: a pleasant pedal feel with no mechanical connection is clearly **achievable**. What remains is how users receive it, and which feel they actually prefer.
 
 ---
 
 ## What we built
 
-To document later but big drone BLDC, an ODrive clone to drive it and a pedal gearbox found on aliexpress, the later need a redesign because its very noisy but generally the principle seems sound.
+Full documentation will come later. In short: a big drone BLDC motor, an ODrive clone to drive it, and a pedal gearbox found on AliExpress. The gearbox needs a redesign because it is very noisy, but the principle seems sound.
 
-## First, what the pedals are actually for
+## What the pedals are for
 
-The efficiency of this system is worse than a chain. We know, and it does not matter, because **the pedals are not there to move the vehicle.**
+This system is less efficient than a chain. That matters little, because **the pedals supply only a small share of the energy that moves the vehicle.**
 
-A person sustains on the order of 75–150 W. A vehicle in this class at realistic commuting speeds needs several times that. Even with a perfect, lossless generator, rider input would cover only something like **20–30% of the energy required to move the vehicle**. The remainder comes from the pack regardless of how the pedals are connected.
+A person sustains on the order of 75–150 W. A vehicle in this class at realistic commuting speeds needs several times that. Even with a lossless generator, rider input would cover only something like **20–30% of the energy required to move the vehicle**. The remainder comes from the pack regardless of how the pedals are connected.
 
-So optimising the pedal path for energy recovery is optimising a rounding error. A few percent of a fifth of the total is not a design driver.
+Optimising the pedal path for energy recovery is therefore not a design driver: it would gain a few percent of a fifth of the total.
 
 The pedals are there for a **public health** reason.
 
 [Living Within Limits](/limits/) identifies sedentary mobility as one of the externalities of car dependency, alongside emissions and noise, and it is one of the few that a vehicle can address directly rather than by consuming less. A commute that is currently an hour of sitting becomes an hour of light, self-paced physical activity, without requiring the user to be fit enough to cycle it unassisted, arrive sweating, or own the confidence in traffic that [Designing for Humans](/humans/) identifies as a real barrier.
 
-That reframes the entire module. Pedalling is not a power source that happens to be good for you. **It is a health feature that happens to return some energy.**
+We therefore treat pedalling as **a health feature that happens to return some energy**.
 
 ---
 
 ## Why chainless follows from that
 
-Once the pedals are understood as an ergonomic and health system rather than a drivetrain, the case for decoupling them becomes much stronger.
+Once the pedals are treated as an ergonomic and health system, the case for decoupling them becomes much stronger.
 
-**Effort becomes a tunable parameter.** This is the decisive one. If the purpose of pedalling is physical activity rather than propulsion, then the *right* amount of effort is a property of the rider, not of the gearing: different fitness levels, different ages, different willingness to arrive warm. With no mechanical coupling, that relationship is configuration rather than hardware. The question *"how much effort should this vehicle ask of this person?"* can be tested across many users and conditions **without building a physical variant for each answer** which is what makes the research method affordable, and is exactly the argument the impact strategy makes for software-configurable assistance.
+**Effort becomes a tunable parameter.** If the purpose of pedalling is physical activity, then the *right* amount of effort depends on the rider: their fitness, their age and how warm they are willing to arrive. With no mechanical coupling, that relationship is set in software. The question *"how much effort should this vehicle ask of this person?"* can be tested across many users and conditions **without building a physical variant for each answer**, which is what makes the research method affordable, and is the argument the impact strategy makes for software-configurable assistance.
 
-**Packaging freedom.** A chain line is a hard geometric constraint running the length of the vehicle, forcing the pedals, the seat, and the driven wheel into a fixed relationship. Removing it makes seating position and pedal position independent, which is precisely the ergonomic freedom that decides whether people will use the vehicle at all.
+**Packaging freedom.** A chain line is a hard geometric constraint running the length of the vehicle, forcing the pedals, the seat, and the driven wheel into a fixed relationship. Without it, seat and pedal positions become independent, and that ergonomic freedom is what decides whether people will use the vehicle.
 
-**Drivetrain simplicity.** No chain, no derailleur, no chain wear, no chain line maintenance, nothing oily exposed to weather along the length of the vehicle.
+**Drivetrain simplicity.** There is no chain or derailleur to wear out or maintain, and nothing oily is exposed to the weather along the length of the vehicle.
 
 ---
 
 ## The counter-argument
 
-The efficiency objection is answered above. The **repairability** objection is not.
+We answered the efficiency objection above, but the **repairability** objection still stands.
 
-A chain is the most universally serviceable component in transport history. A generator and gearbox are not, and [Making It Viable](/economic/) is explicit that repairability is a disqualifier rather than a trade-off. A twenty-year vehicle whose pedal system cannot be fixed by a bike shop in 2045 has a real problem, and choosing commodity parts for the generator is still an open challenge.
+A chain is one of the most widely serviceable components in transport. A generator and gearbox are not, and [Making It Viable](/economic/) treats repairability as a hard requirement. A twenty-year vehicle whose pedal system cannot be fixed by a bike shop in 2045 has a real problem, and choosing commodity parts for the generator is still an open challenge.
 
 ---
 
@@ -97,15 +97,16 @@ The current implementation is wayyy too noisy and heavy.
 
 ## Reproduce it
 
-We will add later the part we used for that.
+We will add the list of parts we used later.
+
 ---
 
 ## Open questions
 
-- **Is there a serviceable version of this that a bike shop could repair in fifteen years?** The one we most need to answer.
-- If it matter, how much of Cixi's pedal feel is hardware and how much is the control loop? We now know good feel is achievable without a chain; we do not know what it costs to reach it with commodity parts.
+- **Is there a serviceable version of this that a bike shop could repair in fifteen years?** This is the question we most need to answer.
+- If it matters, how much of Cixi's pedal feel comes from the hardware and how much from the control loop? We now know good feel is achievable without a chain; we do not know what it costs to reach it with commodity parts.
 - What assistance curve do people actually choose when they are free to choose one, and does it change over weeks of daily use?
-- Does the health benefit survive contact with reality, or do riders simply turn the effort down to zero and leave it there? 
+- Does the health benefit hold in daily use, or do riders simply turn the effort down to zero and leave it there? 
 
 **[Feel free to contact us if you have some light to shed.](/join/)**
 
