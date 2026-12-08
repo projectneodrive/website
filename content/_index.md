@@ -41,7 +41,7 @@ Why we build a series of light intermediate vehicles and test them with real use
 The needs, many of them hard to measure, that decide whether people actually use a mode of transport.
 
 ### {{< icon "scale" >}} [Chapter 4: Living Within Limits](/limits/)
-The climate, material and land limits a vehicle has to respect, and why electrification alone does not meet them.
+The planetary limits a vehicle has to respect, worked through in detail for climate, and why electrification alone does not meet them.
 
 ### {{< icon "zap" >}} [Chapter 5: The Laws of Physics](/physics/)
 How mass, speed, aerodynamics and battery size set a vehicle's energy use and its danger to others.
